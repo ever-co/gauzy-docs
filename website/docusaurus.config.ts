@@ -135,7 +135,7 @@ const config: Config = {
           // a 404 on every doc page. `blob/`, not `edit/`: GitHub sends crawlers on `edit/` to its
           // login page. Checked on a build by `yarn check:edit-urls`.
           editUrl:
-            "https://github.com/ever-co/ever-gauzy-docs/blob/develop/website/",
+            "https://github.com/ever-co/gauzy-docs/blob/develop/website/",
         },
         // This site has no blog/ directory. Docusaurus 3.9 skipped the plugin with a warning; 3.10 builds an empty
         // /blog/ page and lists it in the sitemap. The blog builds only once there is a blog/ to build it from.
