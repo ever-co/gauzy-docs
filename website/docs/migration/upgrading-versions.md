@@ -12,7 +12,7 @@ Version upgrade procedures and breaking change migration.
 
 Before upgrading, always review:
 
-- [GitHub Releases](https://github.com/ever-co/ever-gauzy/releases)
+- [GitHub Releases](https://github.com/ever-co/gauzy/releases)
 - [API Changelog](/reference/api-changelog)
 
 ### 2. Backup

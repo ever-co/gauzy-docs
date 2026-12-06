@@ -941,7 +941,7 @@ While we provide production-ready remote servers, you can also self-host the Gau
 
 ### Quick Reference
 
-**Repository:** https://github.com/ever-co/ever-gauzy
+**Repository:** https://github.com/ever-co/gauzy
 
 **Package Locations:**
 
@@ -1085,7 +1085,7 @@ curl -X POST https://mcp.gauzy.co/sse \
 ### Getting Help
 
 - **Server Status**: https://status.gauzy.co
-- **GitHub Issues**: https://github.com/ever-co/ever-gauzy/issues
+- **GitHub Issues**: https://github.com/ever-co/gauzy/issues
 - **Community Discord**: https://discord.gg/ever
 - **Email Support**: support@ever.co
 
@@ -1145,7 +1145,7 @@ The remote MCP server maintains backward compatibility:
 
 ### Changelog
 
-See https://github.com/ever-co/ever-gauzy/releases for release notes and changelogs.
+See https://github.com/ever-co/gauzy/releases for release notes and changelogs.
 
 ---
 
@@ -1227,12 +1227,12 @@ Contact us for enterprise features:
 - **MCP Protocol Specification**: https://modelcontextprotocol.io
 - **Gauzy Platform Docs**: https://docs.gauzy.co
 - **API Documentation**: https://api.gauzy.co/docs
-- **GitHub Repository**: https://github.com/ever-co/ever-gauzy
+- **GitHub Repository**: https://github.com/ever-co/gauzy
 
 ### Community & Support
 
 - **Discord Community**: https://discord.gg/ever
-- **GitHub Discussions**: https://github.com/ever-co/ever-gauzy/discussions
+- **GitHub Discussions**: https://github.com/ever-co/gauzy/discussions
 - **Stack Overflow**: Tag `gauzy`
 - **Twitter**: @gauzyapp
 
@@ -1254,7 +1254,7 @@ The Gauzy MCP Server is part of the Gauzy Platform.
 
 **License**: AGPLv3 with commercial licensing available
 
-See https://github.com/ever-co/ever-gauzy/blob/develop/LICENSE for details.
+See https://github.com/ever-co/gauzy/blob/develop/LICENSE for details.
 
 For commercial licensing inquiries: licenses@ever.co
 

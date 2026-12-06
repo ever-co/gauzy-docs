@@ -126,7 +126,7 @@ Default user seeding includes protections:
 :::caution
 **CVE-2023-53951** refers to the **public demo environment** (`demo.gauzy.co` / `apidemo.gauzy.co`), which intentionally uses default credentials and secrets for testing purposes. This is expected behavior for a demo environment meant to allow public access and evaluation of the software.
 
-**Production deployments should always use strong, unique secrets configured via environment variables** (e.g., `JWT_SECRET`, `JWT_REFRESH_SECRET`). See the [environment configuration documentation](https://github.com/ever-co/ever-gauzy/blob/develop/.env.sample) for all required security-related environment variables.
+**Production deployments should always use strong, unique secrets configured via environment variables** (e.g., `JWT_SECRET`, `JWT_REFRESH_SECRET`). See the [environment configuration documentation](https://github.com/ever-co/gauzy/blob/develop/.env.sample) for all required security-related environment variables.
 :::
 
 ## Related Pages

@@ -19,8 +19,8 @@ The fastest way to try Gauzy is using Docker Compose with our pre-built images.
 1. **Clone the repository:**
 
 ```bash
-git clone https://github.com/ever-co/ever-gauzy.git
-cd ever-gauzy
+git clone https://github.com/ever-co/gauzy.git
+cd gauzy
 ```
 
 2. **Start the demo environment:**
@@ -84,8 +84,8 @@ For active development and full control over the environment.
 1. **Clone the repository:**
 
 ```bash
-git clone https://github.com/ever-co/ever-gauzy.git
-cd ever-gauzy
+git clone https://github.com/ever-co/gauzy.git
+cd gauzy
 ```
 
 2. **Install dependencies and bootstrap:**
@@ -146,7 +146,7 @@ Download pre-built desktop applications for your operating system.
 ### Download
 
 - **Official**: [gauzy.co/downloads](https://gauzy.co/downloads)
-- **GitHub Releases**: [github.com/ever-co/ever-gauzy/releases](https://github.com/ever-co/ever-gauzy/releases)
+- **GitHub Releases**: [github.com/ever-co/gauzy/releases](https://github.com/ever-co/gauzy/releases)
 
 ### Setup
 
