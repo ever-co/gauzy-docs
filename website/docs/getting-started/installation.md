@@ -54,7 +54,7 @@ yarn --version   # Should output 1.22.x
 ### 3. Clone the Repository
 
 ```bash
-git clone https://github.com/ever-co/ever-gauzy.git
+git clone https://github.com/ever-co/gauzy.git
 cd ever-gauzy
 ```
 

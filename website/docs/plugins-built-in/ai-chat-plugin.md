@@ -139,8 +139,8 @@ graph LR
 
 For implementation details, see the package READMEs on GitHub:
 
-- [`packages/plugins/ai-chat`](https://github.com/ever-co/ever-gauzy/tree/develop/packages/plugins/ai-chat)
-- [`packages/plugins/ai-chat-react-ui`](https://github.com/ever-co/ever-gauzy/tree/develop/packages/plugins/ai-chat-react-ui)
+- [`packages/plugins/ai-chat`](https://github.com/ever-co/gauzy/tree/develop/packages/plugins/ai-chat)
+- [`packages/plugins/ai-chat-react-ui`](https://github.com/ever-co/gauzy/tree/develop/packages/plugins/ai-chat-react-ui)
 
 ## Related Pages
 

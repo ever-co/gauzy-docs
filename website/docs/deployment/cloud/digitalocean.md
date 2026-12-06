@@ -52,7 +52,7 @@ SSH into the droplet and run:
 
 ```bash
 # Clone deployment configs
-git clone https://github.com/ever-co/ever-gauzy.git
+git clone https://github.com/ever-co/gauzy.git
 cd ever-gauzy/.deploy/docker-compose
 
 # Configure environment
