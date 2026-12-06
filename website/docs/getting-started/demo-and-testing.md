@@ -50,8 +50,8 @@ The staging environment is used for pre-release testing:
 ### Quick Demo with Docker
 
 ```bash
-git clone https://github.com/ever-co/ever-gauzy.git
-cd ever-gauzy
+git clone https://github.com/ever-co/gauzy.git
+cd gauzy
 docker-compose -f docker-compose.demo.yml up
 ```
 
@@ -188,4 +188,4 @@ yarn e2e
 | **API Docs**        | https://api.gauzy.co/docs                      |
 | **Swagger**         | https://api.gauzy.co/swg                       |
 | **Downloads**       | https://gauzy.co/downloads                     |
-| **GitHub Releases** | https://github.com/ever-co/ever-gauzy/releases |
+| **GitHub Releases** | https://github.com/ever-co/gauzy/releases |

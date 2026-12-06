@@ -86,5 +86,5 @@ ipcMain.handle("my-plugin::action", async (event, data) => {
 - [TypeScript Handbook](https://www.typescriptlang.org/docs/)
 - [Webpack Documentation](https://webpack.js.org/concepts/)
 - [Akita State Management](https://opensource.salesforce.com/akita/)
-- [GitHub Issues](https://github.com/ever-co/ever-gauzy/issues)
-- [Discussions](https://github.com/ever-co/ever-gauzy/discussions)
+- [GitHub Issues](https://github.com/ever-co/gauzy/issues)
+- [Discussions](https://github.com/ever-co/gauzy/discussions)

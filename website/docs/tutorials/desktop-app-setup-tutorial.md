@@ -16,7 +16,7 @@ Download the latest release for your platform:
 | macOS    | `gauzy-desktop-timer.dmg`       |
 | Linux    | `gauzy-desktop-timer.AppImage`  |
 
-Get the latest from [GitHub Releases](https://github.com/ever-co/ever-gauzy/releases).
+Get the latest from [GitHub Releases](https://github.com/ever-co/gauzy/releases).
 
 ## Installation
 

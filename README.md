@@ -21,7 +21,7 @@ This website was created with [Docusaurus](https://docusaurus.io/).
 
 ## Contributors
 
-View the full list of our [contributors](https://github.com/ever-co/ever-gauzy-docs/graphs/contributors).
+View the full list of our [contributors](https://github.com/ever-co/gauzy-docs/graphs/contributors).
 
 ## Contact Us
 
@@ -48,7 +48,7 @@ If you discover any issue regarding security, please disclose the information re
 
 ## License
 
-We support the open-source community. If you're building awesome non-profit/open-source projects, we're happy to help and will provide (subject to [acceptance criteria](https://github.com/ever-co/ever-gauzy/wiki/Free-license-and-hosting-for-Non-profit-and-Open-Source-projects)) Ever Gauzy Enterprise edition license and free hosting option! Feel free to contact us at <mailto:ever@ever.co> to make a request. More details are explained in our [Wiki](https://github.com/ever-co/ever-gauzy/wiki/Free-license-and-hosting-for-Non-profit-and-Open-Source-projects).
+We support the open-source community. If you're building awesome non-profit/open-source projects, we're happy to help and will provide (subject to [acceptance criteria](https://github.com/ever-co/gauzy/wiki/Free-license-and-hosting-for-Non-profit-and-Open-Source-projects)) Ever Gauzy Enterprise edition license and free hosting option! Feel free to contact us at <mailto:ever@ever.co> to make a request. More details are explained in our [Wiki](https://github.com/ever-co/gauzy/wiki/Free-license-and-hosting-for-Non-profit-and-Open-Source-projects).
 
 GNU General Public License, version 3, as published by the Free Software Foundation.  
 Please see [LICENSE.md](LICENSE.md) file for more details.
@@ -72,7 +72,7 @@ All other brand and product names are trademarks, registered trademarks, or serv
 
 #### Copyright © 2019-present, Ever Co. LTD. All rights reserved.
 
-[![Known Vulnerabilities](https://snyk.io/test/github/ever-co/ever-gauzy-docs/badge.svg?targetFile=website%2Fpackage.json)](https://snyk.io/test/github/ever-co/ever-gauzy-docs?targetFile=website%2Fpackage.json)
+[![Known Vulnerabilities](https://snyk.io/test/github/ever-co/gauzy-docs/badge.svg?targetFile=website%2Fpackage.json)](https://snyk.io/test/github/ever-co/gauzy-docs?targetFile=website%2Fpackage.json)
 [![Codacy Badge](https://app.codacy.com/project/badge/Grade/16495a65fe7140f8aea7e5227ea13150)](https://app.codacy.com/gh/ever-co/ever-gauzy-docs/dashboard?utm_source=gh&utm_medium=referral&utm_content=&utm_campaign=Badge_grade)
 [![DeepScan grade](https://deepscan.io/api/teams/3293/projects/16702/branches/363422/badge/grade.svg)](https://deepscan.io/dashboard#view=project&tid=3293&pid=16702&bid=363422)
 [![FOSSA Status](https://app.fossa.io/api/projects/git%2Bgithub.com%2Fever-co%2Fever-gauzy-docs.svg?type=shield)](https://app.fossa.io/projects/git%2Bgithub.com%2Fever-co%2Fever-gauzy-docs?ref=badge_shield)
@@ -80,5 +80,5 @@ All other brand and product names are trademarks, registered trademarks, or serv
 
 ## P.S.
 
--   If you interested to run on-demand (delivery) or digital marketplace business, check open-source [Ever Demand Platform](https://github.com/ever-co/ever-demand)
+-   If you interested to run on-demand (delivery) or digital marketplace business, check open-source [Ever Demand Platform](https://github.com/ever-co/demand)
 -   [We are Hiring: remote TypeScript / NestJS / Angular developers](https://github.com/ever-co/jobs#available-positions)

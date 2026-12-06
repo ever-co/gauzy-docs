@@ -198,7 +198,7 @@ function HomepageHeader(): JSX.Element {
           </ShimmerCTA>
           <Link
             className="button button--outline button--lg"
-            to="https://github.com/ever-co/ever-gauzy"
+            to="https://github.com/ever-co/gauzy"
             style={{
               borderRadius: '999px',
               borderColor: 'rgba(139, 92, 246, 0.3)',

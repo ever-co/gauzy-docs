@@ -206,7 +206,7 @@ const config: Config = {
               ]
             : []),
           {
-            href: "https://github.com/ever-co/ever-gauzy",
+            href: "https://github.com/ever-co/gauzy",
             label: "GitHub",
             position: "right",
             className: "header-github-link",
@@ -256,7 +256,7 @@ const config: Config = {
             items: [
               {
                 label: "GitHub",
-                href: "https://github.com/ever-co/ever-gauzy",
+                href: "https://github.com/ever-co/gauzy",
               },
               {
                 label: "Website",

@@ -8,13 +8,13 @@ description: "Every call the optional Ever Platform modules of Ever Gauzy can ma
 # What Ever Gauzy sends to Ever Platform
 
 Ever Gauzy has two optional modules that talk to Ever Platform: the **anonymous usage statistics**
-([`@gauzy/plugin-ever-stats`](https://github.com/ever-co/ever-gauzy/blob/develop/packages/plugins/ever-stats/README.md)) and the **connection**
-([`@gauzy/plugin-ever-connect`](https://github.com/ever-co/ever-gauzy/blob/develop/packages/plugins/ever-connect/README.md)). This page lists every
+([`@gauzy/plugin-ever-stats`](https://github.com/ever-co/gauzy/blob/develop/packages/plugins/ever-stats/README.md)) and the **connection**
+([`@gauzy/plugin-ever-connect`](https://github.com/ever-co/gauzy/blob/develop/packages/plugins/ever-connect/README.md)). This page lists every
 call either of them can make. Nothing else in Gauzy calls Ever Platform.
 
 This page is published at [docs.gauzy.co](https://docs.gauzy.co/ever-platform/outbound-calls/) from
-[`ever-co/ever-gauzy-docs`](https://github.com/ever-co/ever-gauzy-docs). The copy in
-`ever-co/ever-gauzy` (`tools/ever-platform/outbound-calls.md`) is the one CI checks against the
+[`ever-co/gauzy-docs`](https://github.com/ever-co/gauzy-docs). The copy in
+`ever-co/gauzy` (`tools/ever-platform/outbound-calls.md`) is the one CI checks against the
 pinned contract; a change to it is copied to the published page.
 
 ## When nothing is sent
@@ -97,7 +97,7 @@ by the web app.
 
 ## How it is checked
 
-- **At run time**, the [egress audit](https://github.com/ever-co/ever-gauzy/blob/develop/tools/egress-audit/README.md) runs the published API and
+- **At run time**, the [egress audit](https://github.com/ever-co/gauzy/blob/develop/tools/egress-audit/README.md) runs the published API and
   web app images on Docker networks with no route out and records every DNS query and connection
   attempt, of the API and of a real browser that opens every page of the web app. With both modules
   off, or loaded but idle, there is none to an Ever host. With a module on, against a mock of Ever
@@ -111,8 +111,8 @@ by the web app.
 
 Run the API with both modules off and capture its traffic (for example `tcpdump -i any host api.ever.co`,
 or a Compose network with `internal: true`): there is none to Ever Platform. Or run the egress audit
-locally, with Docker, at the root of a checkout of [`ever-co/ever-gauzy`](https://github.com/ever-co/ever-gauzy)
-(the audit and its config live there; [its README](https://github.com/ever-co/ever-gauzy/blob/develop/tools/egress-audit/README.md#running-it) has the
+locally, with Docker, at the root of a checkout of [`ever-co/gauzy`](https://github.com/ever-co/gauzy)
+(the audit and its config live there; [its README](https://github.com/ever-co/gauzy/blob/develop/tools/egress-audit/README.md#running-it) has the
 other modes and the route-list check):
 
 ```sh
