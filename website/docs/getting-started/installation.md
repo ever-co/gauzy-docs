@@ -55,7 +55,7 @@ yarn --version   # Should output 1.22.x
 
 ```bash
 git clone https://github.com/ever-co/gauzy.git
-cd ever-gauzy
+cd gauzy
 ```
 
 ### 4. Bootstrap the Project

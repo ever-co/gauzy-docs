@@ -21,7 +21,7 @@ Getting started with Ever Gauzy development including environment setup, tooling
 ```bash
 # Clone the repository
 git clone https://github.com/ever-co/gauzy.git
-cd ever-gauzy
+cd gauzy
 
 # Install dependencies
 yarn install

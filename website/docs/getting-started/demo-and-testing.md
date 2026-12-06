@@ -51,7 +51,7 @@ The staging environment is used for pre-release testing:
 
 ```bash
 git clone https://github.com/ever-co/gauzy.git
-cd ever-gauzy
+cd gauzy
 docker-compose -f docker-compose.demo.yml up
 ```
 
