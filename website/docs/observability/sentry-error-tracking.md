@@ -47,8 +47,9 @@ Browser JavaScript project for the web app.
 Leave `SENTRY_DSN` empty to turn Sentry off for that part.
 
 The web app reads `SENTRY_TRACES_SAMPLE_RATE` as a whole number, so a fraction
-such as `0.1` becomes `0` there and turns its tracing and session replays off,
-while the API uses `0.1`. For the web app, leave the variable unset (it then
+such as `0.1` becomes `0` there and turns its tracing and ordinary session
+replays off, while the API uses `0.1`. Sessions with an error still record a
+replay either way. For the web app, leave the variable unset (it then
 samples 1%) or set `1` to sample everything.
 
 ## Features

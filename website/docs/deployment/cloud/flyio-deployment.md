@@ -23,7 +23,24 @@ fly launch --name gauzy-api --image ghcr.io/ever-co/gauzy-api:latest
 
 ```bash
 fly postgres create --name gauzy-db
-fly postgres attach gauzy-db --app gauzy-api
+```
+
+It prints the connection details: user `postgres`, its password, and the host
+`gauzy-db.flycast` on port 5432. Save the password. Create Gauzy's database:
+
+```bash
+fly postgres connect --app gauzy-db
+# then, at the postgres=# prompt:
+CREATE DATABASE gauzy;
+```
+
+Gauzy does not read the `DATABASE_URL` that `fly postgres attach` sets, so give
+the API app the separate settings as secrets:
+
+```bash
+fly secrets set --app gauzy-api \
+  DB_TYPE=postgres DB_HOST=gauzy-db.flycast DB_PORT=5432 \
+  DB_NAME=gauzy DB_USER=postgres DB_PASS='replace-with-the-printed-password'
 ```
 
 ### 3. Create Redis
@@ -63,10 +80,12 @@ fly secrets set \
   CLIENT_BASE_URL=https://gauzy-webapp.fly.dev
 ```
 
-The API refuses to start on the default signing secrets, and refuses to seed its
+With `NODE_ENV=production` and `DEMO` not `true` (as in the `fly.toml` below),
+the API refuses to start on the default signing secrets, and refuses to seed its
 first accounts while the three `DEMO_*_PASSWORD` values are unset or left at
-their defaults. The first start against an empty database creates a Super Admin,
-an Admin and an Employee with those passwords.
+their defaults. With `DEMO=true` it does neither. The first start against an
+empty database creates a Super Admin, an Admin and an Employee with those
+passwords.
 
 ### 5. Deploy
 
@@ -115,9 +134,11 @@ and SQLite on a volume, which suits a short private trial.
 :::warning Demo settings are not safe on a public address
 While `DEMO=true`, an API without its own signing secrets falls back to default
 values that are published in the repository, and anyone who knows them can forge
-sign-in tokens for any user. Even for a trial, set `JWT_SECRET`,
-`JWT_REFRESH_TOKEN_SECRET`, `JWT_VERIFICATION_TOKEN_SECRET` and
-`EXPRESS_SESSION_SECRET` as Fly secrets (as in step 4) before the first deploy.
+sign-in tokens for any user. It also seeds its first accounts with the published
+default passwords. Even for a trial, set all the secrets of step 4 before the
+first deploy: the four signing and session secrets and the three
+`DEMO_*_PASSWORD` values. If the API already started once without them, change
+the three accounts' passwords in the app.
 :::
 
 For real use, before the first deploy:
@@ -125,9 +146,14 @@ For real use, before the first deploy:
 - In `api/fly.toml`, set `DEMO="false"` and `NODE_ENV="production"` in the
   `[env]` block, and in `webapp/fly.toml` set `DEMO="false"`.
 - Switch the images to `ghcr.io/ever-co/gauzy-api` and
-  `ghcr.io/ever-co/gauzy-webapp`, and use PostgreSQL (above).
-- Set the secrets of step 4 on the API app.
+  `ghcr.io/ever-co/gauzy-webapp`.
+- Use PostgreSQL: step 2, with your API app's name in `--app`.
 - Change the app names and URLs in both files.
+- Set the secrets of step 4 on the API app, with `API_BASE_URL` and
+  `CLIENT_BASE_URL` set to your apps' addresses
+  (`https://<your API app>.fly.dev`, `https://<your web app>.fly.dev`). A Fly
+  secret wins over the same name in `fly.toml`, so these two must match the new
+  names too.
 
 Fly app names are global, so the `app` names in the files (`ever-gauzy-api`,
 `ever-gauzy-webapp`) are most likely taken: put your own names in `app`, then

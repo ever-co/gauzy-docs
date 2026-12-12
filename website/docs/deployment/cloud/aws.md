@@ -121,9 +121,10 @@ aws cloudfront create-distribution \
   image instead: it takes `API_BASE_URL`, `CLIENT_BASE_URL`, `SENTRY_DSN` and
   the other settings listed in
   [`.deploy/webapp/replacements.sed`](https://github.com/ever-co/gauzy/blob/develop/.deploy/webapp/replacements.sed)
-  when the container starts. Settings not in that list, such as the demo sign-in
-  values (`DEMO_*_EMAIL`, `DEMO_*_PASSWORD`), are fixed when the image is built,
-  so setting them on the container changes nothing.
+  when the container starts. Most settings not in that list, such as the demo
+  sign-in values (`DEMO_*_EMAIL`, `DEMO_*_PASSWORD`), are fixed when the image
+  is built, so setting them on the container changes nothing. `COOKIE_DOMAIN` is
+  a known gap: the image takes it neither at build time nor at start.
 
 ## Related Pages
 

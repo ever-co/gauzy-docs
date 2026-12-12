@@ -43,13 +43,16 @@ REDIS_URL=rediss://<user>:<password>@<host>:<port>
 Use the user, host and port your provider gives you. Upstash, for example, gives
 `rediss://default:<password>@<name>.upstash.io:6379`.
 
-If the user or password contains characters that have a meaning in a URL (`#`,
-`@`, `:`, `/`, `?`, `%`), percent-encode them first: `#` becomes `%23`, `@`
-becomes `%40`. Otherwise the URL is cut at that character and the connection
-fails.
+Use a Redis password made of letters and digits only (most providers let you
+generate or reset one). Gauzy builds and reads the Redis URL in several places,
+and a password with characters that have a meaning in a URL (`#`, `@`, `:`, `/`,
+`?`, `%`) breaks some of them: unencoded, the URL is cut at that character;
+percent-encoded (`#` as `%23`), the background job queues send the encoded text
+as the password.
 
-With the separate variables, `REDIS_TLS=true` builds the same `rediss://` URL.
-When `NODE_ENV=production`, the API checks the server's TLS certificate.
+With the separate variables, `REDIS_TLS=true` turns TLS on the same way (the
+password goes into the URL as it is, so the same advice applies). When
+`NODE_ENV=production`, the API checks the server's TLS certificate.
 
 ## BullMQ Job Queues
 

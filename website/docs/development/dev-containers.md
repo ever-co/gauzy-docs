@@ -47,7 +47,19 @@ yarn start
 ```
 
 This starts the API on port 3000 and the web app on port 4200, with SQLite as
-the database (see `.env.local`).
+the database. The first start seeds a Super Admin, an Admin and an Employee with
+the published default passwords. To give them your own passwords, export
+`DEMO_SUPER_ADMIN_PASSWORD`, `DEMO_ADMIN_PASSWORD` and `DEMO_EMPLOYEE_PASSWORD`
+before that first start.
+
+### How settings reach the API
+
+The API reads `.env`, then the tracked `.env.local`, which wins over both `.env`
+and your shell. It runs the API in demo mode, with SQLite and without Redis. To
+keep a value you export in the shell over `.env.local`, add its name to
+`ENV_LOCAL_NO_OVERRIDE` (a comma-separated list), as the examples below do.
+Variables that `.env.local` does not set, such as the three passwords above,
+need no listing.
 
 ### With PostgreSQL and Redis
 
@@ -57,9 +69,9 @@ PostgreSQL on port 5432 and Redis on a port Docker picks, so read that port
 back:
 
 ```bash
-# Pick a database password: the compose file and the API both read DB_PASS
+# Replace the password: the compose file and the API both read DB_PASS
 export DB_TYPE=postgres DB_HOST=localhost DB_PORT=5432
-export DB_NAME=gauzy DB_USER=postgres DB_PASS=<a password>
+export DB_NAME=gauzy DB_USER=postgres DB_PASS='replace-with-a-password'
 
 docker compose -f docker-compose.infra.yml up -d db redis
 
@@ -67,11 +79,15 @@ docker compose -f docker-compose.infra.yml up -d db redis
 REDIS_ADDR=$(docker compose -f docker-compose.infra.yml port redis 6379)
 export REDIS_ENABLED=true REDIS_URL=redis://localhost:${REDIS_ADDR##*:}
 
+# Keep these over the SQLite and no-Redis values of .env.local
+KEEP=DB_TYPE,DB_HOST,DB_PORT,DB_NAME,DB_USER,DB_PASS,REDIS_ENABLED,REDIS_URL
+SEP=${ENV_LOCAL_NO_OVERRIDE:+$ENV_LOCAL_NO_OVERRIDE,}
+export ENV_LOCAL_NO_OVERRIDE="$SEP$KEEP"
+
 yarn start
 ```
 
-Values set in the shell win over `.env.local` (see below). Run
-`docker compose -f docker-compose.infra.yml up -d` without service names to
+Run `docker compose -f docker-compose.infra.yml up -d` without service names to
 start MinIO, OpenSearch and the other services too.
 
 ## Addresses in a codespace
@@ -79,26 +95,41 @@ start MinIO, OpenSearch and the other services too.
 In a codespace, the terminals set `API_BASE_URL` to the forwarded API address
 (`https://<codespace>-3000.app.github.dev`), and `CLIENT_BASE_URL` and
 `ALLOWED_ORIGINS` to the forwarded web app address
-(`https://<codespace>-4200.app.github.dev`). The script that does it is
+(`https://<codespace>-4200.app.github.dev`), and add the three names to
+`ENV_LOCAL_NO_OVERRIDE`. The script that does it is
 [`.devcontainer/codespaces-env.sh`](https://github.com/ever-co/gauzy/blob/develop/.devcontainer/codespaces-env.sh).
-Values you set yourself win: first in the shell, then in `.env.local`, then in
-`.env`.
+For these three, values you set yourself win: first in the shell, then in
+`.env.local`, then in `.env`.
 
 Forwarded ports are private by default: only you can open them, after GitHub
 signs you in. The web app, though, calls the API from another address (port 4200
 calls port 3000), and the browser's cross-origin preflight requests to a private
 port carry no GitHub sign-in, so they fail. The web app therefore needs port
 3000 set to **Public** in the Ports view, and anyone with its address can then
-reach that development API.
+reach that development API. Keep port 4200 private.
 
-Before you make port 3000 public:
+As `.env.local` sets it up, a public API is open to anyone: demo mode lets the
+demo accounts sign in with a published code, and the signing secrets are
+published too, so anyone can forge a sign-in token. Before you make port 3000
+public, stop the API and start it outside demo mode, with your own secrets:
 
-1. Give the seeded accounts your own passwords: set `DEMO_SUPER_ADMIN_PASSWORD`,
-   `DEMO_ADMIN_PASSWORD` and `DEMO_EMPLOYEE_PASSWORD` in the shell before the
-   first `yarn start` (the first start seeds them), or sign in and change the
-   passwords of a database that is already seeded.
-2. Then set port 3000 to **Public**, and set it back to **Private** when you are
-   done.
+```bash
+export DEMO=false
+export JWT_SECRET=$(openssl rand -hex 64)
+export JWT_REFRESH_TOKEN_SECRET=$(openssl rand -hex 64)
+export JWT_VERIFICATION_TOKEN_SECRET=$(openssl rand -hex 64)
+export EXPRESS_SESSION_SECRET=$(openssl rand -hex 64)
+KEEP=DEMO,JWT_SECRET,JWT_REFRESH_TOKEN_SECRET,JWT_VERIFICATION_TOKEN_SECRET
+SEP=${ENV_LOCAL_NO_OVERRIDE:+$ENV_LOCAL_NO_OVERRIDE,}
+export ENV_LOCAL_NO_OVERRIDE="$SEP$KEEP,EXPRESS_SESSION_SECRET"
+yarn start
+```
+
+If the database was seeded with the default passwords, start again from an empty
+one with your own passwords: stop the API, delete `apps/api/data/gauzy.sqlite3`
+(or drop and create the PostgreSQL database again), export the three
+`DEMO_*_PASSWORD` values, and start it. Then set port 3000 to **Public**, and
+set it back to **Private** when you are done.
 
 If you only open the API yourself in the browser (for example its Swagger page),
 keep it private.
