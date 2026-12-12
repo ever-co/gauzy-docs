@@ -31,6 +31,16 @@ Sentry is automatically configured in the API when `SENTRY_DSN` is set. It captu
 - Slow database queries
 - Performance traces
 
+### API and web app in separate projects
+
+The API and the web app each read `SENTRY_DSN` from their own environment, so each can report to its own Sentry project: a Node.js project for the API and a Browser JavaScript project for the web app.
+
+- **API:** set `SENTRY_DSN` on the API container or process.
+- **Web app, Docker image** (`gauzy-webapp`): set `SENTRY_DSN` on the web app container. The image writes it into the app when the container starts.
+- **Web app, static build:** set `SENTRY_DSN` before `yarn build:gauzy:prod`, which writes it into the build.
+
+Leave `SENTRY_DSN` empty to turn Sentry off for that part.
+
 ## Features
 
 | Feature          | Description                    |
