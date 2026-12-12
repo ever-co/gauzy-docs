@@ -119,9 +119,11 @@ aws cloudfront create-distribution \
   [CORS Configuration](/security/cors-configuration)).
 - To change a setting without rebuilding, run the `ghcr.io/ever-co/gauzy-webapp`
   image instead: it takes `API_BASE_URL`, `CLIENT_BASE_URL`, `SENTRY_DSN` and
-  most other settings when the container starts. The demo sign-in values
-  (`DEMO_*_EMAIL`, `DEMO_*_PASSWORD`) are the exception: they are fixed when the
-  image is built, so setting them on the container changes nothing.
+  the other settings listed in
+  [`.deploy/webapp/replacements.sed`](https://github.com/ever-co/gauzy/blob/develop/.deploy/webapp/replacements.sed)
+  when the container starts. Settings not in that list, such as the demo sign-in
+  values (`DEMO_*_EMAIL`, `DEMO_*_PASSWORD`), are fixed when the image is built,
+  so setting them on the container changes nothing.
 
 ## Related Pages
 
