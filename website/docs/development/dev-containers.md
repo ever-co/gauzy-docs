@@ -106,8 +106,12 @@ In a codespace, the terminals set `API_BASE_URL` to the forwarded API address
 [`.devcontainer/codespaces-env.sh`](https://github.com/ever-co/gauzy/blob/develop/.devcontainer/codespaces-env.sh).
 For these three, values you set yourself win: first in the shell, then in
 `.env.local`, then in `.env`. In those two files the script ignores the
-`localhost` defaults, so to use `localhost` addresses, export them in the shell
-(as shown at the end of this page).
+`localhost` defaults of `API_BASE_URL` and `CLIENT_BASE_URL`
+(`http://localhost:3000` and `http://localhost:4200`), so to use those, export
+them in the shell (as shown at the end of this page). An `ALLOWED_ORIGINS` in
+those files is used as written, even a `localhost` one, which leaves the
+forwarded web app out of the API's allowed origins: in a codespace, leave it
+unset there.
 
 Forwarded ports are private by default: only you can open them, after GitHub
 signs you in. The web app, though, calls the API from another address (port 4200
@@ -122,8 +126,9 @@ too, so anyone can forge a sign-in token, and the demo seed creates extra
 accounts with published passwords. Before you make port 3000 public, start again
 from an empty database, outside demo mode, with your own secrets and passwords:
 
-1. Stop the API and delete its database: `apps/api/data/gauzy.sqlite3` for
-   SQLite, or drop and create the `gauzy` database again for PostgreSQL.
+1. Stop the API and delete its database. For SQLite, delete the file that
+   `DB_PATH` names, or `apps/api/data/gauzy.sqlite3` when `DB_PATH` is unset.
+   For PostgreSQL, drop and create the `gauzy` database again.
 2. In the same shell, run:
 
 ```bash

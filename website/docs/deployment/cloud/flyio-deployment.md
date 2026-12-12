@@ -68,7 +68,7 @@ echo "$SUPER_ADMIN_PASSWORD $ADMIN_PASSWORD $EMPLOYEE_PASSWORD"
 Then set the secrets:
 
 ```bash
-fly secrets set \
+fly secrets set --app gauzy-api \
   JWT_SECRET=$(openssl rand -hex 64) \
   JWT_REFRESH_TOKEN_SECRET=$(openssl rand -hex 64) \
   JWT_VERIFICATION_TOKEN_SECRET=$(openssl rand -hex 64) \
@@ -137,19 +137,30 @@ accounts accept a published sign-in code whatever their passwords, an API
 without its own signing secrets falls back to defaults published in the
 repository, and the first accounts get the published default passwords. Anyone
 who finds the address can sign in. Use them as shipped only for a short trial
-with no real data, and take the apps down afterwards. For anything else, make
+with no real data, and take the apps down afterward. For anything else, make
 the changes for real use below first.
+
+Accounts keep the password they were created with: setting the
+`DEMO_*_PASSWORD` secrets later does not change it, and a demo database also
+holds extra demo accounts with published passwords. So never carry a trial's
+database over to real use: start real use from an empty database (step 2),
+where the first start creates only the three accounts, with your passwords.
 :::
 
 For both a trial and real use, Fly app names are global, so the `app` names in
-the files (`ever-gauzy-api`, `ever-gauzy-webapp`) are most likely taken:
+the files (`ever-gauzy-api`, `ever-gauzy-webapp`) are most likely taken. Put
+your own names in `app` in both files, and set `API_BASE_URL` and
+`CLIENT_BASE_URL` in the `[env]` block of both files to
+`https://<your API app>.fly.dev` and `https://<your web app>.fly.dev`. Then
+create each app, from its folder:
 
-- Put your own names in `app` in both files, and set `API_BASE_URL` and
-  `CLIENT_BASE_URL` in the `[env]` block of both files to
-  `https://<your API app>.fly.dev` and `https://<your web app>.fly.dev`.
-- Set the secrets of step 4 on the API app, with `API_BASE_URL` and
-  `CLIENT_BASE_URL` set to those same addresses: a Fly secret wins over the same
-  name in `fly.toml`.
+```bash
+fly apps create <the app name in this fly.toml>
+```
+
+Then set the secrets of step 4 on the API app: `--app <your API app>` in place
+of `--app gauzy-api`, and `API_BASE_URL` and `CLIENT_BASE_URL` set to the
+addresses above (a Fly secret wins over the same name in `fly.toml`).
 
 For real use, also, before the first deploy:
 
@@ -158,12 +169,6 @@ For real use, also, before the first deploy:
 - Switch the images to `ghcr.io/ever-co/gauzy-api` and
   `ghcr.io/ever-co/gauzy-webapp`.
 - Use PostgreSQL: step 2, with your API app's name in `--app`.
-
-Create each app before anything else, from its folder:
-
-```bash
-fly apps create <the app name in this fly.toml>
-```
 
 Then run each command from the app's folder (`.fly/applications/api` or
 `.fly/applications/webapp`):
@@ -174,13 +179,13 @@ Then run each command from the app's folder (`.fly/applications/api` or
 # fly.toml (lax as shipped)
 fly volumes create api_data --region lax --size 1
 
-# API only: a larger machine, and one machine while the database
-# is SQLite on a volume
-fly scale vm shared-cpu-2x
-fly scale count 1
-
 # Deploy (or redeploy) the app
 fly deploy
+
+# API only, after its first deploy (these change existing machines): a
+# larger machine, and one machine while the database is SQLite on a volume
+fly scale vm shared-cpu-2x
+fly scale count 1
 ```
 
 - Use the same region for the volume as `primary_region` in `fly.toml`.
