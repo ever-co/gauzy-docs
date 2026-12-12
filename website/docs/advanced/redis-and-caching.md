@@ -34,8 +34,10 @@ A hosted Redis such as [Upstash](https://upstash.com), Redis Cloud or a cloud pr
 
 ```env
 REDIS_ENABLED=true
-REDIS_URL=rediss://default:<password>@<host>:6379
+REDIS_URL=rediss://<user>:<password>@<host>:<port>
 ```
+
+Use the user, host and port your provider gives you. Upstash, for example, gives `rediss://default:<password>@<name>.upstash.io:6379`.
 
 With the separate variables, `REDIS_TLS=true` builds the same `rediss://` URL. When `NODE_ENV=production`, the API checks the server's TLS certificate.
 
