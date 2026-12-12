@@ -124,7 +124,9 @@ As `.env.local` sets it up, a public API is open to anyone: demo mode lets the
 demo accounts sign in with a published code, the signing secrets are published
 too, so anyone can forge a sign-in token, and the demo seed creates extra
 accounts with published passwords. Before you make port 3000 public, start again
-from an empty database, outside demo mode, with your own secrets and passwords:
+from an empty database, outside demo mode, with your own secrets and passwords,
+and with rate limits on (the tracked `.env.local` sets `THROTTLE_ENABLED=false`,
+which also turns off the limit of five sign-in tries a minute):
 
 1. Stop the API and delete its database. For SQLite, delete the file that
    `DB_PATH` names, or `apps/api/data/gauzy.sqlite3` when `DB_PATH` is unset.
@@ -136,13 +138,14 @@ export DEMO_SUPER_ADMIN_PASSWORD='replace-with-a-password'
 export DEMO_ADMIN_PASSWORD='replace-with-another-password'
 export DEMO_EMPLOYEE_PASSWORD='replace-with-a-third-password'
 export DEMO=false
+export THROTTLE_ENABLED=true
 export JWT_SECRET=$(openssl rand -hex 64)
 export JWT_REFRESH_TOKEN_SECRET=$(openssl rand -hex 64)
 export JWT_VERIFICATION_TOKEN_SECRET=$(openssl rand -hex 64)
 export EXPRESS_SESSION_SECRET=$(openssl rand -hex 64)
 KEEP=DEMO,JWT_SECRET,JWT_REFRESH_TOKEN_SECRET,JWT_VERIFICATION_TOKEN_SECRET
 SEP=${ENV_LOCAL_NO_OVERRIDE:+$ENV_LOCAL_NO_OVERRIDE,}
-export ENV_LOCAL_NO_OVERRIDE="$SEP$KEEP,EXPRESS_SESSION_SECRET"
+export ENV_LOCAL_NO_OVERRIDE="$SEP$KEEP,EXPRESS_SESSION_SECRET,THROTTLE_ENABLED"
 yarn start
 ```
 
