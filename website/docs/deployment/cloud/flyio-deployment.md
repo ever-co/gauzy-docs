@@ -168,7 +168,8 @@ Then run each command from the app's folder (`.fly/applications/api` or
 
 ```bash
 # API only: a volume for its data folder (the SQLite database),
-# mounted as api_data in api/fly.toml
+# mounted as api_data in api/fly.toml. Use the region of primary_region in
+# fly.toml (lax as shipped)
 fly volumes create api_data --region lax --size 1
 
 # API only: a larger machine, and one machine while the database
