@@ -129,35 +129,37 @@ The repository has ready-made configs for the API and the web app in
 [`.fly/applications`](https://github.com/ever-co/gauzy/tree/develop/.fly/applications)
 (`api/fly.toml` and `webapp/fly.toml`). They run the demo images
 (`gauzy-api-demo`, `gauzy-webapp-demo`) with `DEMO=true`, `NODE_ENV=development`
-and SQLite on a volume, which suits a short private trial.
+and SQLite on a volume.
 
-:::warning Demo settings are not safe on a public address
-While `DEMO=true`, an API without its own signing secrets falls back to default
-values that are published in the repository, and anyone who knows them can forge
-sign-in tokens for any user. It also seeds its first accounts with the published
-default passwords. Even for a trial, set all the secrets of step 4 before the
-first deploy: the four signing and session secrets and the three
-`DEMO_*_PASSWORD` values. If the API already started once without them, change
-the three accounts' passwords in the app.
+:::warning As shipped, these are demo configs
+With `DEMO=true` and `NODE_ENV=development`, the seeded demo admin and employee
+accounts accept a published sign-in code whatever their passwords, an API
+without its own signing secrets falls back to defaults published in the
+repository, and the first accounts get the published default passwords. Anyone
+who finds the address can sign in. Use them as shipped only for a short trial
+with no real data, and take the apps down afterwards. For anything else, make
+the changes for real use below first.
 :::
 
-For real use, before the first deploy:
+For both a trial and real use, Fly app names are global, so the `app` names in
+the files (`ever-gauzy-api`, `ever-gauzy-webapp`) are most likely taken:
+
+- Put your own names in `app` in both files, and set `API_BASE_URL` and
+  `CLIENT_BASE_URL` in the `[env]` block of both files to
+  `https://<your API app>.fly.dev` and `https://<your web app>.fly.dev`.
+- Set the secrets of step 4 on the API app, with `API_BASE_URL` and
+  `CLIENT_BASE_URL` set to those same addresses: a Fly secret wins over the same
+  name in `fly.toml`.
+
+For real use, also, before the first deploy:
 
 - In `api/fly.toml`, set `DEMO="false"` and `NODE_ENV="production"` in the
   `[env]` block, and in `webapp/fly.toml` set `DEMO="false"`.
 - Switch the images to `ghcr.io/ever-co/gauzy-api` and
   `ghcr.io/ever-co/gauzy-webapp`.
 - Use PostgreSQL: step 2, with your API app's name in `--app`.
-- Change the app names and URLs in both files.
-- Set the secrets of step 4 on the API app, with `API_BASE_URL` and
-  `CLIENT_BASE_URL` set to your apps' addresses
-  (`https://<your API app>.fly.dev`, `https://<your web app>.fly.dev`). A Fly
-  secret wins over the same name in `fly.toml`, so these two must match the new
-  names too.
 
-Fly app names are global, so the `app` names in the files (`ever-gauzy-api`,
-`ever-gauzy-webapp`) are most likely taken: put your own names in `app`, then
-create each app before anything else, from its folder:
+Create each app before anything else, from its folder:
 
 ```bash
 fly apps create <the app name in this fly.toml>

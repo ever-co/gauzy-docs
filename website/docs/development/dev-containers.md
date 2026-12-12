@@ -69,7 +69,8 @@ PostgreSQL on port 5432 and Redis on a port Docker picks, so read that port
 back:
 
 ```bash
-# Replace the password: the compose file and the API both read DB_PASS
+# Replace the password: the compose file and the API both read DB_PASS.
+# Once the database volume exists, keep the password it was created with.
 export DB_TYPE=postgres DB_HOST=localhost DB_PORT=5432
 export DB_NAME=gauzy DB_USER=postgres DB_PASS='replace-with-a-password'
 
@@ -87,6 +88,11 @@ export ENV_LOCAL_NO_OVERRIDE="$SEP$KEEP"
 yarn start
 ```
 
+PostgreSQL sets its password only when it creates its data volume, so a new
+`DB_PASS` on a later run does not change it, and the API then fails to sign in.
+Reuse the first password, or change it in PostgreSQL (`ALTER USER postgres
+PASSWORD '...'`) before you start the API.
+
 Run `docker compose -f docker-compose.infra.yml up -d` without service names to
 start MinIO, OpenSearch and the other services too.
 
@@ -99,7 +105,9 @@ In a codespace, the terminals set `API_BASE_URL` to the forwarded API address
 `ENV_LOCAL_NO_OVERRIDE`. The script that does it is
 [`.devcontainer/codespaces-env.sh`](https://github.com/ever-co/gauzy/blob/develop/.devcontainer/codespaces-env.sh).
 For these three, values you set yourself win: first in the shell, then in
-`.env.local`, then in `.env`.
+`.env.local`, then in `.env`. In those two files the script ignores the
+`localhost` defaults, so to use `localhost` addresses, export them in the shell
+(as shown at the end of this page).
 
 Forwarded ports are private by default: only you can open them, after GitHub
 signs you in. The web app, though, calls the API from another address (port 4200
@@ -109,11 +117,19 @@ port carry no GitHub sign-in, so they fail. The web app therefore needs port
 reach that development API. Keep port 4200 private.
 
 As `.env.local` sets it up, a public API is open to anyone: demo mode lets the
-demo accounts sign in with a published code, and the signing secrets are
-published too, so anyone can forge a sign-in token. Before you make port 3000
-public, stop the API and start it outside demo mode, with your own secrets:
+demo accounts sign in with a published code, the signing secrets are published
+too, so anyone can forge a sign-in token, and the demo seed creates extra
+accounts with published passwords. Before you make port 3000 public, start again
+from an empty database, outside demo mode, with your own secrets and passwords:
+
+1. Stop the API and delete its database: `apps/api/data/gauzy.sqlite3` for
+   SQLite, or drop and create the `gauzy` database again for PostgreSQL.
+2. In the same shell, run:
 
 ```bash
+export DEMO_SUPER_ADMIN_PASSWORD='replace-with-a-password'
+export DEMO_ADMIN_PASSWORD='replace-with-another-password'
+export DEMO_EMPLOYEE_PASSWORD='replace-with-a-third-password'
 export DEMO=false
 export JWT_SECRET=$(openssl rand -hex 64)
 export JWT_REFRESH_TOKEN_SECRET=$(openssl rand -hex 64)
@@ -125,11 +141,9 @@ export ENV_LOCAL_NO_OVERRIDE="$SEP$KEEP,EXPRESS_SESSION_SECRET"
 yarn start
 ```
 
-If the database was seeded with the default passwords, start again from an empty
-one with your own passwords: stop the API, delete `apps/api/data/gauzy.sqlite3`
-(or drop and create the PostgreSQL database again), export the three
-`DEMO_*_PASSWORD` values, and start it. Then set port 3000 to **Public**, and
-set it back to **Private** when you are done.
+The first start seeds only the Super Admin, the Admin and the Employee, with
+your passwords. Then set port 3000 to **Public**, and set it back to **Private**
+when you are done.
 
 If you only open the API yourself in the browser (for example its Swagger page),
 keep it private.

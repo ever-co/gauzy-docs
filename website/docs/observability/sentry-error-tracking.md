@@ -50,7 +50,9 @@ The web app reads `SENTRY_TRACES_SAMPLE_RATE` as a whole number, so a fraction
 such as `0.1` becomes `0` there and turns its tracing and ordinary session
 replays off, while the API uses `0.1`. Sessions with an error still record a
 replay either way. For the web app, leave the variable unset (it then
-samples 1%) or set `1` to sample everything.
+samples 1%) or set `1` to sample everything. The repository's `.env.compose`
+sets `0.1` when the variable is unset, so with the Docker Compose setup, set
+`SENTRY_TRACES_SAMPLE_RATE=1` for the web app container, or edit that line.
 
 ## Features
 

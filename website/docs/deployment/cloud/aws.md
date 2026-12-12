@@ -123,8 +123,10 @@ aws cloudfront create-distribution \
   [`.deploy/webapp/replacements.sed`](https://github.com/ever-co/gauzy/blob/develop/.deploy/webapp/replacements.sed)
   when the container starts. Most settings not in that list, such as the demo
   sign-in values (`DEMO_*_EMAIL`, `DEMO_*_PASSWORD`), are fixed when the image
-  is built, so setting them on the container changes nothing. `COOKIE_DOMAIN` is
-  a known gap: the image takes it neither at build time nor at start.
+  is built, so setting them on the container changes nothing. Known gaps:
+  `DEFAULT_LATITUDE` and `DEFAULT_LONGITUDE` are in the list but fixed at build
+  time all the same, and `COOKIE_DOMAIN` is taken neither at build time nor at
+  start.
 
 ## Related Pages
 
