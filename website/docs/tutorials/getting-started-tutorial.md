@@ -16,8 +16,8 @@ A comprehensive walkthrough to set up Ever Gauzy from scratch.
 ## Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/ever-co/ever-gauzy.git
-cd ever-gauzy
+git clone https://github.com/ever-co/gauzy.git
+cd gauzy
 ```
 
 ## Step 2: Install Dependencies

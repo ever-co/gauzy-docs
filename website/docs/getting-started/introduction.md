@@ -115,8 +115,8 @@ Ever® Gauzy™ is part of the larger [Ever® Platform](https://ever.co) ecosyst
 | Product                                                     | Description                                                                                |
 | ----------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
 | **[Ever® Gauzy™](https://gauzy.co)**                        | Business Management Platform (this project)                                                |
-| **[Ever® Teams™](https://github.com/ever-co/ever-teams)**   | Work & Project Management — React/Next.js + React Native frontend connecting to Gauzy APIs |
-| **[Ever® Demand™](https://github.com/ever-co/ever-demand)** | On-Demand & Delivery Platform                                                              |
+| **[Ever® Teams™](https://github.com/ever-co/teams)**   | Work & Project Management — React/Next.js + React Native frontend connecting to Gauzy APIs |
+| **[Ever® Demand™](https://github.com/ever-co/demand)** | On-Demand & Delivery Platform                                                              |
 
 ## Quick Links
 
@@ -136,7 +136,7 @@ Ever® Gauzy™ is part of the larger [Ever® Platform](https://ever.co) ecosyst
 - **Demo**: [demo.gauzy.co](https://demo.gauzy.co)
 - **Downloads**: [gauzy.co/downloads](https://gauzy.co/downloads)
 - **API Docs**: [api.gauzy.co/docs](https://api.gauzy.co/docs)
-- **GitHub**: [ever-co/ever-gauzy](https://github.com/ever-co/ever-gauzy)
+- **GitHub**: [ever-co/gauzy](https://github.com/ever-co/gauzy)
 - **Discord**: [discord.gg/hKQfn4j](https://discord.gg/hKQfn4j)
 
 ## License

@@ -16,7 +16,7 @@ Deploy Ever Gauzy to Railway with one-click setup.
 
 1. Go to Railway dashboard
 2. Click **New Project** → **Deploy from GitHub repo**
-3. Select `ever-co/ever-gauzy`
+3. Select `ever-co/gauzy`
 
 ### 2. Add Services
 

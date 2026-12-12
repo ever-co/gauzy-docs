@@ -17,10 +17,10 @@ automation, and AI. Each integration is a plugin in the Ever Gauzy repository (`
 | ----------- | ------------------------------------------------------------------- | :---------------: | ------------------------------------------------------------------------------------------------------- |
 | **GitHub**  | Issues (both ways), pull requests linked to tasks, repositories     |  Bi-directional   | [GitHub Integration](/integrations/github-integration)                                                  |
 | **Jira**    | Jira Cloud projects and issues                                      |  Bi-directional   | [Jira Integration](/integrations/jira-integration)                                                      |
-| **Linear**  | Teams and issues                                                    |  Bi-directional   | [Plugin README](https://github.com/ever-co/ever-gauzy/tree/develop/packages/plugins/integration-linear) |
-| **Asana**   | Projects and tasks (sections as statuses)                           |  Bi-directional   | [Plugin README](https://github.com/ever-co/ever-gauzy/tree/develop/packages/plugins/integration-asana)  |
-| **Trello**  | Boards and cards (lists as statuses)                                |  Bi-directional   | [Plugin README](https://github.com/ever-co/ever-gauzy/tree/develop/packages/plugins/integration-trello) |
-| **Plane**   | The Plane project-management app, served from Gauzy data by a proxy | Plane → Gauzy API | [Plugin README](https://github.com/ever-co/ever-gauzy/tree/develop/packages/plugins/integration-plane)  |
+| **Linear**  | Teams and issues                                                    |  Bi-directional   | [Plugin README](https://github.com/ever-co/gauzy/tree/develop/packages/plugins/integration-linear) |
+| **Asana**   | Projects and tasks (sections as statuses)                           |  Bi-directional   | [Plugin README](https://github.com/ever-co/gauzy/tree/develop/packages/plugins/integration-asana)  |
+| **Trello**  | Boards and cards (lists as statuses)                                |  Bi-directional   | [Plugin README](https://github.com/ever-co/gauzy/tree/develop/packages/plugins/integration-trello) |
+| **Plane**   | The Plane project-management app, served from Gauzy data by a proxy | Plane → Gauzy API | [Plugin README](https://github.com/ever-co/gauzy/tree/develop/packages/plugins/integration-plane)  |
 
 ### Time tracking and freelance marketplaces
 
@@ -45,7 +45,7 @@ automation, and AI. Each integration is a plugin in the Ever Gauzy repository (`
 | Integration    | What it connects                                             |   Sync Direction   | Guide                                                                                                       |
 | -------------- | ------------------------------------------------------------ | :----------------: | ----------------------------------------------------------------------------------------------------------- |
 | **Ever Works** | Tasks, teams, goals, missions, ideas, docs, agents and inbox |   Bi-directional   | [Ever Works Integration](/integrations/ever-works-integration)                                              |
-| **Ever Async** | Task links and status of the projects you share (read-only)  | Gauzy → Ever Async | [Plugin README](https://github.com/ever-co/ever-gauzy/tree/develop/packages/plugins/integration-ever-async) |
+| **Ever Async** | Task links and status of the projects you share (read-only)  | Gauzy → Ever Async | [Plugin README](https://github.com/ever-co/gauzy/tree/develop/packages/plugins/integration-ever-async) |
 
 ## Which integration do I need?
 
