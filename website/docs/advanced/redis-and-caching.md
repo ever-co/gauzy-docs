@@ -26,20 +26,30 @@ Redis is used for several purposes in Gauzy:
 | `REDIS_PASSWORD` | Redis password | —           |
 | `REDIS_TLS`      | Enable TLS     | `false`     |
 
-Set `REDIS_ENABLED=true` to use Redis. `REDIS_URL` (a full connection URL) takes precedence over the separate variables above.
+Set `REDIS_ENABLED=true` to use Redis. `REDIS_URL` (a full connection URL) takes
+precedence over the separate variables above.
 
 ### Hosted Redis (TLS)
 
-A hosted Redis such as [Upstash](https://upstash.com), Redis Cloud or a cloud provider's managed Redis works through `REDIS_URL`. A `rediss://` URL turns TLS on:
+A hosted Redis such as [Upstash](https://upstash.com), Redis Cloud or a cloud
+provider's managed Redis works through `REDIS_URL`. A `rediss://` URL turns TLS
+on:
 
 ```env
 REDIS_ENABLED=true
 REDIS_URL=rediss://<user>:<password>@<host>:<port>
 ```
 
-Use the user, host and port your provider gives you. Upstash, for example, gives `rediss://default:<password>@<name>.upstash.io:6379`.
+Use the user, host and port your provider gives you. Upstash, for example, gives
+`rediss://default:<password>@<name>.upstash.io:6379`.
 
-With the separate variables, `REDIS_TLS=true` builds the same `rediss://` URL. When `NODE_ENV=production`, the API checks the server's TLS certificate.
+If the user or password contains characters that have a meaning in a URL (`#`,
+`@`, `:`, `/`, `?`, `%`), percent-encode them first: `#` becomes `%23`, `@`
+becomes `%40`. Otherwise the URL is cut at that character and the connection
+fails.
+
+With the separate variables, `REDIS_TLS=true` builds the same `rediss://` URL.
+When `NODE_ENV=production`, the API checks the server's TLS certificate.
 
 ## BullMQ Job Queues
 

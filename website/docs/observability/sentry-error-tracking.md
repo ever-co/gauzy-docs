@@ -24,7 +24,8 @@ SENTRY_ENVIRONMENT=production
 
 ### 3. Integration
 
-Sentry is automatically configured in the API when `SENTRY_DSN` is set. It captures:
+Sentry is automatically configured in the API when `SENTRY_DSN` is set. It
+captures:
 
 - Unhandled exceptions
 - HTTP 5xx responses
@@ -33,13 +34,22 @@ Sentry is automatically configured in the API when `SENTRY_DSN` is set. It captu
 
 ### API and web app in separate projects
 
-The API and the web app each read `SENTRY_DSN` from their own environment, so each can report to its own Sentry project: a Node.js project for the API and a Browser JavaScript project for the web app.
+The API and the web app each read `SENTRY_DSN` from their own environment, so
+each can report to its own Sentry project: a Node.js project for the API and a
+Browser JavaScript project for the web app.
 
 - **API:** set `SENTRY_DSN` on the API container or process.
-- **Web app, Docker image** (`gauzy-webapp`): set `SENTRY_DSN` on the web app container. The image writes it into the app when the container starts.
-- **Web app, static build:** set `SENTRY_DSN` before `yarn build:gauzy:prod`, which writes it into the build.
+- **Web app, Docker image** (`gauzy-webapp`): set `SENTRY_DSN` on the web app
+  container. The image writes it into the app when the container starts.
+- **Web app, static build:** set `SENTRY_DSN` before `yarn build:gauzy:prod`,
+  which writes it into the build.
 
 Leave `SENTRY_DSN` empty to turn Sentry off for that part.
+
+The web app reads `SENTRY_TRACES_SAMPLE_RATE` as a whole number, so a fraction
+such as `0.1` becomes `0` there and turns its tracing and session replays off,
+while the API uses `0.1`. For the web app, leave the variable unset (it then
+samples 1%) or set `1` to sample everything.
 
 ## Features
 
@@ -72,6 +82,7 @@ sentry-cli releases files $VERSION upload-sourcemaps ./dist
 
 ## Related Pages
 
-- [Error Handling Architecture](/architecture/error-handling-architecture) — error patterns
+- [Error Handling Architecture](/architecture/error-handling-architecture) —
+  error patterns
 - [Prometheus Metrics](/observability/prometheus-metrics) — metrics monitoring
 - [Grafana Dashboards](/observability/grafana-dashboards) — visualization

@@ -94,7 +94,8 @@ AWS_REGION=us-east-1
 
 ## Static Hosting (Web App)
 
-Host the Angular webapp on S3 + CloudFront, with the API running elsewhere (for example on ECS):
+Host the Angular webapp on S3 + CloudFront, with the API running elsewhere (for
+example on ECS):
 
 ```bash
 # The web app takes its settings when it is built: set them first
@@ -112,9 +113,15 @@ aws cloudfront create-distribution \
   --origin-domain-name gauzy-webapp.s3.amazonaws.com
 ```
 
-- The web app uses hash URLs (`/#/pages/...`), so CloudFront needs only `index.html` as its default root object, no rewrite rules.
-- On the API, add the web app's address to `ALLOWED_ORIGINS` (see [CORS Configuration](/security/cors-configuration)).
-- To change a setting without rebuilding, run the `ghcr.io/ever-co/gauzy-webapp` image instead: it takes `API_BASE_URL` and the other settings when the container starts.
+- The web app uses hash URLs (`/#/pages/...`), so CloudFront needs only
+  `index.html` as its default root object, no rewrite rules.
+- On the API, add the web app's address to `ALLOWED_ORIGINS` (see
+  [CORS Configuration](/security/cors-configuration)).
+- To change a setting without rebuilding, run the `ghcr.io/ever-co/gauzy-webapp`
+  image instead: it takes `API_BASE_URL`, `CLIENT_BASE_URL`, `SENTRY_DSN` and
+  most other settings when the container starts. The demo sign-in values
+  (`DEMO_*_EMAIL`, `DEMO_*_PASSWORD`) are the exception: they are fixed when the
+  image is built, so setting them on the container changes nothing.
 
 ## Related Pages
 
