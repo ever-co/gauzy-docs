@@ -13,6 +13,12 @@ Deploy Ever Gauzy to Fly.io for global edge deployment.
 
 ## Quick Start
 
+Fly app names are global, so `gauzy-api` and `gauzy-db` below are examples
+that are most likely taken. Pick your own names and use them everywhere these
+appear: in `--name` and `--app`, in `DB_HOST` (`<your database app>.flycast`)
+and in `API_BASE_URL` (`https://<your API app>.fly.dev`). `CLIENT_BASE_URL` is
+the address of your web app (see the repository's configs below).
+
 ### 1. Launch App
 
 ```bash
@@ -79,6 +85,9 @@ fly secrets set --app gauzy-api \
   API_BASE_URL=https://gauzy-api.fly.dev \
   CLIENT_BASE_URL=https://gauzy-webapp.fly.dev
 ```
+
+You never need the four signing secrets again: the API reads them from Fly.
+Setting new ones later signs everyone out.
 
 With `NODE_ENV=production` and `DEMO` not `true` (as in the `fly.toml` below),
 the API refuses to start on the default signing secrets, and refuses to seed its
