@@ -29,8 +29,9 @@ build.
 
 ## Open it
 
-- **GitHub Codespaces:** open <https://codespaces.new/ever-co/gauzy> and pick a
-  machine with at least 4 cores and 16 GB of memory.
+- **GitHub Codespaces:** open
+  [codespaces.new/ever-co/gauzy](https://codespaces.new/ever-co/gauzy) and pick
+  a machine with at least 4 cores and 16 GB of memory.
 - **VS Code:** install the
   [Dev Containers](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers)
   extension and run **Dev Containers: Clone Repository in Container Volume**
