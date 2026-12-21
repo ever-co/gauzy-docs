@@ -1,7 +1,3 @@
----
-sidebar_position: 24
----
-
 # Dev Container and GitHub Codespaces
 
 Develop Ever Gauzy in a ready-made container, in VS Code or in GitHub

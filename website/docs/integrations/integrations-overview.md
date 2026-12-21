@@ -1,7 +1,3 @@
----
-sidebar_position: 1
----
-
 <!-- markdownlint-disable MD013 -->
 
 # Integrations Overview
