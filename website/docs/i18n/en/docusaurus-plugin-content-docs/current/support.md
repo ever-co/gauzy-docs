@@ -13,8 +13,8 @@ Get help with Ever Gauzy — from community resources to enterprise support.
 
 | Channel                | Link                                                               | Best For                       |
 | ---------------------- | ------------------------------------------------------------------ | ------------------------------ |
-| **GitHub Issues**      | [ever-co/ever-gauzy](https://github.com/ever-co/ever-gauzy/issues) | Bug reports, feature requests  |
-| **GitHub Discussions** | [Discussions](https://github.com/ever-co/ever-gauzy/discussions)   | Questions, ideas, show & tell  |
+| **GitHub Issues**      | [ever-co/gauzy](https://github.com/ever-co/gauzy/issues) | Bug reports, feature requests  |
+| **GitHub Discussions** | [Discussions](https://github.com/ever-co/gauzy/discussions)   | Questions, ideas, show & tell  |
 | **Discord**            | [Join Discord](https://discord.com/invite/msqRJ4w)                 | Real-time chat, community help |
 | **Gitter**             | [ever-co/gauzy](https://gitter.im/ever-co/gauzy)                   | Developer discussions          |
 | **Stack Overflow**     | [Tag: gauzy](https://stackoverflow.com/questions/tagged/gauzy)     | Technical Q&A                  |

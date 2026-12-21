@@ -33,7 +33,7 @@ The API Reference tab is built from `reference/openapi.json`, the OpenAPI docume
 $ curl -fsS https://api.gauzy.co/swg-json -o reference/openapi.json
 ```
 
-The MCP Reference tab is built from `reference/mcp.json`: the tools the MCP server in [ever-gauzy](https://github.com/ever-co/ever-gauzy) reports, captured with [mcp-parser](https://www.npmjs.com/package/mcp-parser), with a description of the server and its stdio command added. `reference/mcp-groups.json` lists each tool under the file in `packages/mcp-server/src/lib/tools` that registers it. To refresh the tools, build the server in an ever-gauzy checkout and capture it, then replace the `tools` in `reference/mcp.json` with the capture's:
+The MCP Reference tab is built from `reference/mcp.json`: the tools the MCP server in [gauzy](https://github.com/ever-co/gauzy) reports, captured with [mcp-parser](https://www.npmjs.com/package/mcp-parser), with a description of the server and its stdio command added. `reference/mcp-groups.json` lists each tool under the file in `packages/mcp-server/src/lib/tools` that registers it. To refresh the tools, build the server in an ever-gauzy checkout and capture it, then replace the `tools` in `reference/mcp.json` with the capture's:
 
 ```
 $ yarn build:mcp:prod

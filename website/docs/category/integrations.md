@@ -1,6 +1,6 @@
 ---
 title: "🔗 Integrations"
-description: "Third-party integrations including Upwork, HubStaff, GitHub, Zapier, and more."
+description: "Third-party integrations including GitHub, Jira, Upwork, HubStaff, Zapier, Activepieces, and more."
 slug: "category/-integrations"
 ---
 

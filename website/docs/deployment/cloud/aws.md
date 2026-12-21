@@ -90,11 +90,16 @@ AWS_REGION=us-east-1
 
 ## Static Hosting (Web App)
 
-Host the Angular webapp on S3 + CloudFront:
+Host the Angular webapp on S3 + CloudFront, with the API running elsewhere (for
+example on ECS):
 
 ```bash
-# Build webapp
-yarn build:prod:webapp
+# The web app takes its settings when it is built: set them first
+export API_BASE_URL=https://api.example.com
+export CLIENT_BASE_URL=https://app.example.com
+
+# Build the web app (output in dist/apps/gauzy)
+yarn build:gauzy:prod
 
 # Upload to S3
 aws s3 sync dist/apps/gauzy/ s3://gauzy-webapp/ --delete
@@ -103,6 +108,21 @@ aws s3 sync dist/apps/gauzy/ s3://gauzy-webapp/ --delete
 aws cloudfront create-distribution \
   --origin-domain-name gauzy-webapp.s3.amazonaws.com
 ```
+
+- The web app uses hash URLs (`/#/pages/...`), so CloudFront needs only
+  `index.html` as its default root object, no rewrite rules.
+- On the API, add the web app's address to `ALLOWED_ORIGINS` (see
+  [CORS Configuration](/security/cors-configuration)).
+- To change a setting without rebuilding, run the `ghcr.io/ever-co/gauzy-webapp`
+  image instead: it takes `API_BASE_URL`, `CLIENT_BASE_URL`, `SENTRY_DSN` and
+  the other settings listed in
+  [`.deploy/webapp/replacements.sed`](https://github.com/ever-co/gauzy/blob/develop/.deploy/webapp/replacements.sed)
+  when the container starts. Most settings not in that list, such as the demo
+  sign-in values (`DEMO_*_EMAIL`, `DEMO_*_PASSWORD`), are fixed when the image
+  is built, so setting them on the container changes nothing. Known gaps:
+  `DEFAULT_LATITUDE` and `DEFAULT_LONGITUDE` are in the list but fixed at build
+  time all the same, and `COOKIE_DOMAIN` is taken neither at build time nor at
+  start.
 
 ## Related Pages
 

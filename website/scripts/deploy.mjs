@@ -1,5 +1,5 @@
 // Publishes the built site to GitHub Pages, as `docusaurus deploy` did: the contents of build/ as a
-// new commit on the deployment branch of ever-co/ever-gauzy-docs. CircleCI's
+// new commit on the deployment branch of ever-co/gauzy-docs. CircleCI's
 // `GIT_USER=evereq yarn run deploy --skip-build` publishes the build it has just checked; without
 // --skip-build the site is built first. The same settings as before: GIT_USER with GIT_PASS for
 // HTTPS, or USE_SSH=true; ORGANIZATION_NAME, PROJECT_NAME, DEPLOYMENT_BRANCH, GITHUB_HOST and
@@ -15,7 +15,7 @@ const useSsh = env.USE_SSH === "true";
 if (!useSsh && !env.GIT_USER) throw new Error("Set GIT_USER (with GIT_PASS for HTTPS), or USE_SSH=true");
 
 const org = env.ORGANIZATION_NAME || "ever-co";
-const project = env.PROJECT_NAME || "ever-gauzy-docs";
+const project = env.PROJECT_NAME || "gauzy-docs";
 const branch = env.DEPLOYMENT_BRANCH || "gh-pages";
 const host = env.GITHUB_HOST || "github.com";
 const credentials = env.GIT_PASS ? `${encodeURIComponent(env.GIT_USER)}:${encodeURIComponent(env.GIT_PASS)}` : env.GIT_USER;

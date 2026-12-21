@@ -22,6 +22,34 @@ Redis is used for several purposes in Gauzy:
 | `REDIS_PASSWORD` | Redis password | —           |
 | `REDIS_TLS`      | Enable TLS     | `false`     |
 
+Set `REDIS_ENABLED=true` to use Redis. `REDIS_URL` (a full connection URL) takes
+precedence over the separate variables above.
+
+### Hosted Redis (TLS)
+
+A hosted Redis such as [Upstash](https://upstash.com), Redis Cloud or a cloud
+provider's managed Redis works through `REDIS_URL`. A `rediss://` URL turns TLS
+on:
+
+```env
+REDIS_ENABLED=true
+REDIS_URL=rediss://<user>:<password>@<host>:<port>
+```
+
+Use the user, host and port your provider gives you. Upstash, for example, gives
+`rediss://default:<password>@<name>.upstash.io:6379`.
+
+Use a Redis password made of letters and digits only (most providers let you
+generate or reset one). Gauzy builds and reads the Redis URL in several places,
+and a password with characters that have a meaning in a URL (`#`, `@`, `:`, `/`,
+`?`, `%`) breaks some of them: unencoded, the URL is cut at that character;
+percent-encoded (`#` as `%23`), the background job queues send the encoded text
+as the password.
+
+With the separate variables, `REDIS_TLS=true` turns TLS on the same way (the
+password goes into the URL as it is, so the same advice applies). When
+`NODE_ENV=production`, the API checks the server's TLS certificate.
+
 ## BullMQ Job Queues
 
 Background jobs are processed using BullMQ with Redis:

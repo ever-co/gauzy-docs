@@ -9,11 +9,11 @@ export default defineConfig({
   favicon: "./static/img/favicon.png",
   // Every page's link preview shows the site's own overview image, as Docusaurus's themeConfig.image did.
   ogImage: "./static/overview.png",
-  repo: "https://github.com/ever-co/ever-gauzy-docs",
+  repo: "https://github.com/ever-co/gauzy-docs",
   editBranch: "develop",
   editBasePath: "website",
   theme: {
-    appearance: { default: "dark" },
+    appearance: { default: "system" },
     colors: { primary: "#6c5ce7", light: "#a89eff", dark: "#3f31b5" },
     fonts: { sans: "Inter" },
   },
@@ -27,7 +27,7 @@ export default defineConfig({
   navbar: {
     links: [
       { type: "link", href: "/support", label: "Support" },
-      { type: "github", href: "https://github.com/ever-co/ever-gauzy" },
+      { type: "github", href: "https://github.com/ever-co/gauzy" },
     ],
   },
   footer: {
@@ -696,6 +696,7 @@ export default defineConfig({
                 "development/dependency-management",
                 "development/code-scaffolding",
                 "development/code-review-checklist",
+                "development/dev-containers",
               ],
             },
             {
@@ -850,8 +851,8 @@ export default defineConfig({
               pages: [
                 { page: "category/mcp-server", hidden: true },
                 "mcp-server/mcp-overview",
-                "mcp-server/mcp-configuration",
                 "mcp-server/mcp-server",
+                "mcp-server/mcp-configuration",
                 "mcp-server/mcp-tool-reference",
               ],
             },
