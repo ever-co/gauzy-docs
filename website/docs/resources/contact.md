@@ -12,10 +12,10 @@ sidebar_position: 100
 - **Email**: [info@ever.co](mailto:info@ever.co)
 - **Website**: [ever.co](https://ever.co)
 
-## Sales & Licensing
+## Sales
 
 - **Email**: [sales@ever.co](mailto:sales@ever.co)
-- For commercial licensing, enterprise plans, and custom deployments.
+- For paid plans, hosting on Ever Cloud and custom deployments.
 
 ## Technical Support
 

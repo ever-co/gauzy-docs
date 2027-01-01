@@ -29,7 +29,7 @@ The name "Gauzy" comes from the concept of **transparency**. The platform was or
 
 - **Transparency** — share business metrics, compensation, and time tracking with stakeholders
 - **Fairness** — fair employee compensation through profit-based and revenue-based bonus calculations
-- **Open Source** — fully open-source with community and enterprise editions
+- **Open Source** — fully open source, with Community, Business and Unlimited editions
 
 ## Key Highlights
 
@@ -141,4 +141,4 @@ Ever® Gauzy™ is part of the larger [Ever® Platform](https://ever.co) ecosyst
 
 ## License
 
-Ever Gauzy is available under the [AGPL-3.0 license](../licensing/licensing) for open-source use, with commercial licenses available for proprietary deployments.
+Ever Gauzy is open source under the [Apache-2.0 license](../licensing/licensing). Paid plans are services: membership of Ever Platform with Ever SI, customer support, hosting on Ever Cloud and AI credits; see the [pricing page](https://gauzy.co/pricing).

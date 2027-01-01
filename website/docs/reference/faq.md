@@ -14,7 +14,7 @@ Ever Gauzy is an open-source business management platform that includes time tra
 
 ### Is Ever Gauzy free?
 
-Yes! Ever Gauzy is open-source under the AGPL-3.0 license. You can self-host it for free. Commercial licenses are also available.
+Yes! Ever Gauzy is open source under the Apache-2.0 license. You can self-host it for free, also in closed-source products. Paid plans are services: membership of Ever Platform with Ever SI, customer support, hosting on Ever Cloud and AI credits.
 
 ### What's the difference between Ever Gauzy and Ever Teams?
 

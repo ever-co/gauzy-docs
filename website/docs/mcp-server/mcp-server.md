@@ -1101,7 +1101,7 @@ curl -X POST https://mcp.gauzy.co/sse \
 | OAuth Token Requests    | 10    | 1 hour     |
 | Tool Executions         | 100   | 15 minutes |
 
-**Enterprise plans** available with higher limits and SLA.
+**Unlimited plans** available with higher limits.
 
 ### Request Limits
 
@@ -1252,11 +1252,11 @@ Contact us for enterprise features:
 
 The Gauzy MCP Server is part of the Gauzy Platform.
 
-**License**: AGPLv3 with commercial licensing available
+**License**: Apache-2.0
 
 See https://github.com/ever-co/gauzy/blob/develop/LICENSE for details.
 
-For commercial licensing inquiries: licenses@ever.co
+Paid plans and their prices: https://gauzy.co/pricing
 
 ---
 

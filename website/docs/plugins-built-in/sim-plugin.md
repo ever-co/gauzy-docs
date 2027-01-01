@@ -13,7 +13,7 @@ The SIM (Sim Studio) integration plugin brings AI-native workflow orchestration 
 | **Package** | `@gauzy/plugin-integration-sim`                                      |
 | **Source**  | `packages/plugins/integration-sim`                                   |
 | **SDK**     | [`simstudio-ts-sdk`](https://www.npmjs.com/package/simstudio-ts-sdk) |
-| **License** | AGPL-3.0                                                             |
+| **License** | Apache-2.0                                                           |
 | **Version** | 0.1.0                                                                |
 
 ---
