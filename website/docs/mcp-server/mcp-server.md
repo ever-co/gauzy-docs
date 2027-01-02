@@ -1023,7 +1023,7 @@ curl -X POST https://mcpauth.gauzy.co/oauth2/introspect \
 
 - Default limit: 100 requests per 15 minutes
 - Wait for rate limit window to reset
-- For higher limits, contact support for enterprise plan
+- For higher limits, contact support
 - Check `X-RateLimit-Remaining` header in responses
 
 ### Tool Execution Errors
@@ -1201,21 +1201,21 @@ See https://github.com/ever-co/gauzy/releases for release notes and changelogs.
 
 ---
 
-## 🌟 Enterprise Features
+## 🌟 Paid Plans
 
-Contact us for enterprise features:
+- **Business**: 8/5 customer support
+- **Unlimited**: 24/7 customer support
 
-- **Higher Rate Limits**: Custom limits for high-volume usage
-- **SLA Guarantees**: 99.99% uptime with credits
-- **Priority Support**: 24/7 dedicated support team
+With the Community edition and with one-time purchases, customer support is available at additional charge.
+
+We also help with:
+
 - **Custom Deployment**: On-premise or private cloud
-- **SSO Integration**: SAML 2.0, LDAP, Active Directory
-- **Advanced Analytics**: Usage metrics and insights
-- **Dedicated Infrastructure**: Isolated servers
 - **Custom Integrations**: Tailored tool development
-- **Training & Onboarding**: Team training sessions
 
-**Contact**: enterprise@ever.co
+**Plans and prices**: https://gauzy.co/pricing
+
+**Contact**: sales@ever.co
 
 ---
 
