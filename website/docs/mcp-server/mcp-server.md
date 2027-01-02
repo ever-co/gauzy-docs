@@ -1187,7 +1187,7 @@ See https://github.com/ever-co/gauzy/releases for release notes and changelogs.
 - [Security](https://gauzy.co/security), what we do to protect the data. We do not hold a SOC 2 report.
 - [Sub-processors](https://gauzy.co/subprocessors), who processes data for us and where
 
-**Place of the data:** when you run the server yourself, the data stays where you host it. Our hosted server uses the providers in the list above.
+**Place of the data:** it depends on three things: where the Gauzy API runs that `API_BASE_URL` names, where the MCP server runs, and which AI client you connect, because the client receives the results. Nothing of it reaches our servers only when you host both the API and the MCP server yourself. Our hosted servers use the providers in the list above.
 
 ---
 
