@@ -1193,10 +1193,10 @@ See https://github.com/ever-co/gauzy/releases for release notes and changelogs.
 
 ## 🌟 Paid Plans
 
-- **Business**: 8/5 customer support
-- **Unlimited**: 24/7 customer support
+- **Business subscription**: 8/5 customer support
+- **Unlimited subscription**: 24/7 customer support
 
-With the Community edition and with one-time purchases, customer support is available at additional charge.
+With the free software and with any one-time purchase, customer support is available at additional charge.
 
 We also help with:
 
