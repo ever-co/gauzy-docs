@@ -12,14 +12,14 @@ Ever Gauzy is licensed under the **Apache License, Version 2.0** (Apache-2.0).
 
 ### Key Terms
 
-| Term               | Description                                              |
-| ------------------ | -------------------------------------------------------- |
-| Source code access | No obligation to publish your changes                    |
-| Modification       | Allowed, mark the files you changed                      |
-| Commercial use     | Allowed, also in closed-source products                  |
-| Patent grant       | Included                                                 |
-| Attribution        | Include a copy of the license, keep the notices and the NOTICE file |
-| Trademarks         | Not licensed                                             |
+| Term | Description |
+| --- | --- |
+| Source code access | No obligation to publish your changes |
+| Modification | Allowed, mark the files you changed |
+| Commercial use | Allowed, also in closed-source products |
+| Patent grant | Included |
+| Attribution | Include the license, the notices and the NOTICE file |
+| Trademarks | Not licensed |
 
 ### What This Means
 
