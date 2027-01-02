@@ -1153,7 +1153,6 @@ See https://github.com/ever-co/gauzy/releases for release notes and changelogs.
 - TLS 1.3 encryption for all connections
 - Perfect Forward Secrecy (PFS)
 - HSTS headers enforced
-- Certificate pinning support
 
 **Authentication & Authorization:**
 
@@ -1166,7 +1165,6 @@ See https://github.com/ever-co/gauzy/releases for release notes and changelogs.
 **Data Protection:**
 
 - No storage of Gauzy passwords
-- Tokens encrypted at rest (Redis)
 - Session hijacking protection
 - CSRF protection for state-changing operations
 - XSS prevention with HTML escaping
@@ -1176,8 +1174,6 @@ See https://github.com/ever-co/gauzy/releases for release notes and changelogs.
 - Complete request/response logging
 - User action tracking
 - Failed authentication alerting
-- Anomaly detection
-- Compliance reporting
 
 ### Compliance
 
