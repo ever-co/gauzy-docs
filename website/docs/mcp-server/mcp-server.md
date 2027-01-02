@@ -23,7 +23,7 @@ Our remote MCP infrastructure is ready for immediate use:
 **What this means for you:**
 
 - No installation or hosting required
-- Enterprise-grade infrastructure with 99.9% uptime
+- Infrastructure hosted and run by Ever Co. LTD
 - OAuth 2.0 secured endpoints
 - Automatic scaling and load balancing
 - Real-time operations with WebSocket support
@@ -1115,7 +1115,6 @@ curl -X POST https://mcp.gauzy.co/sse \
 **Production Server Performance:**
 
 - **Latency**: < 100ms (p50), < 500ms (p99)
-- **Uptime**: 99.9% SLA
 - **Throughput**: 10,000+ requests/second
 - **Concurrent connections**: 50,000+ (WebSocket)
 
