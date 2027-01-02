@@ -7,7 +7,7 @@ sidebar_position: 99
 
 # Support
 
-Get help with Ever Gauzy — from community resources to enterprise support.
+Get help with Ever Gauzy — from community resources to the support of a paid plan.
 
 ## Community Support
 
