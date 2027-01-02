@@ -1110,13 +1110,9 @@ curl -X POST https://mcp.gauzy.co/sse \
 - **Session TTL**: 30 minutes (sliding window)
 - **Token expiry**: 15 minutes (access), 7 days (refresh)
 
-### Performance Metrics
+### Performance
 
-**Production Server Performance:**
-
-- **Latency**: < 100ms (p50), < 500ms (p99)
-- **Throughput**: 10,000+ requests/second
-- **Concurrent connections**: 50,000+ (WebSocket)
+Response times depend on the tool, on the amount of data and on the server that runs it. We promise no fixed figures.
 
 ---
 
