@@ -1183,17 +1183,16 @@ See https://github.com/ever-co/gauzy/releases for release notes and changelogs.
 
 **Standards:**
 
-- SOC 2 Type II (in progress)
-- GDPR compliant
-- CCPA compliant
 - OAuth 2.0 (RFC 6749, 6750)
 - OpenID Connect compatible
 
-**Data Residency:**
+**Data protection:**
 
-- Production: US East (configurable)
-- Data never leaves your specified region
-- On-premise deployment available
+- [Data Processing Addendum](https://gauzy.co/dpa), the agreement about personal data
+- [Security](https://gauzy.co/security), what we do to protect the data. We do not hold a SOC 2 report.
+- [Sub-processors](https://gauzy.co/subprocessors), who processes data for us and where
+
+**Place of the data:** when you run the server yourself, the data stays where you host it. Our hosted server uses the providers in the list above.
 
 ---
 
