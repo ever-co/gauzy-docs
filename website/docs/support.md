@@ -40,8 +40,8 @@ yarn --version
 ## Support with a paid plan
 
 The Business subscription includes 8/5 customer support, and the Unlimited
-subscription 24/7. With the free software and with any one-time purchase, customer support
-is available at additional charge.
+subscription 24/7. With the free software and with any one-time purchase,
+customer support is available at additional charge.
 
 We also help with:
 

@@ -46,7 +46,8 @@ Key third-party dependencies and their licenses.
 ## License Compliance
 
 - Most dependencies are MIT licensed (permissive)
-- Redis up to 7.2 is under BSD-3-Clause, Redis 7.4 under RSALv2 or SSPLv1, and Redis 8 under RSALv2, SSPLv1 or AGPL-3.0
+- Redis up to 7.2 is under BSD-3-Clause, Redis 7.4 under RSALv2 or SSPLv1,
+  and Redis 8 under RSALv2, SSPLv1 or AGPL-3.0
 - Always verify latest license terms when upgrading
 
 ## Related Pages
