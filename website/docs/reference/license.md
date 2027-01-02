@@ -27,7 +27,7 @@ Ever Gauzy is licensed under the **Apache License, Version 2.0** (Apache-2.0).
 - ✅ You **can** modify the source code
 - ✅ You **can** host it for your organization
 - ✅ You **can** keep your changes private
-- ⚠️ You **must** keep the copyright and license notices and the NOTICE file
+- ⚠️ You **must** include a copy of the license and keep the copyright and license notices and the NOTICE file
 
 ## Paid plans
 
