@@ -37,17 +37,18 @@ npm --version
 yarn --version
 ```
 
-## Enterprise Support
+## Support with a paid plan
 
-For organizations requiring dedicated support:
+The Business edition includes 8/5 customer support, and the Unlimited edition
+24/7. With the Community edition and with one-time purchases, customer support
+is available at additional charge.
 
-- **Priority issue resolution**
-- **Dedicated support channel**
+We also help with:
+
 - **Custom feature development**
-- **SLA-backed response times**
-- **Deployment and migration assistance**
+- **Deployment and migration**
 
-Contact: [support@ever.co](mailto:support@ever.co)
+Contact: [support@ever.co](mailto:support@ever.co). Plans and prices: [gauzy.co/pricing](https://gauzy.co/pricing).
 
 ## Useful Links
 

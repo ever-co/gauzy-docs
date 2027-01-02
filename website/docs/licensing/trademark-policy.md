@@ -34,7 +34,7 @@ When forking Ever Gauzy:
 - Must use a distinct name
 - Must not use Ever Gauzy branding
 - Must credit the original project
-- Must comply with AGPL-3.0 license terms
+- Must comply with Apache-2.0 license terms
 
 ## Contact
 

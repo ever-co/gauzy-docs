@@ -5,48 +5,38 @@ slug: licensing
 
 # Licensing
 
-Ever Gauzy is available under multiple licenses.
+Ever Gauzy is open source under the [Apache License, Version 2.0](https://github.com/ever-co/gauzy/blob/develop/LICENSE).
 
-## License Types
+## What you can do
 
-| License        | Use Case                 |    Cost    |
-| -------------- | ------------------------ | :--------: |
-| **AGPL-3.0**   | Open-source, self-hosted |    Free    |
-| **Commercial** | SaaS, proprietary use    |    Paid    |
-| **Enterprise** | Custom terms, support    | Negotiated |
+- ✅ Use, copy and modify it, for any purpose
+- ✅ Distribute it, also in closed-source and commercial products
+- ✅ Host it for your own organization or for your customers
+- ✅ Keep your changes private
+- ⚠️ Include a copy of the license, keep the copyright and license notices and
+  what the NOTICE file says, and mark the files you changed
+- ⚠️ Trademarks are not licensed (see the [Trademark Policy](/licensing/trademark-policy))
 
-## AGPL-3.0
+Versions released before 1 January 2027 were published under the GNU Affero
+General Public License, version 3 (AGPL-3.0). They stay available under that
+license.
 
-The default license for Ever Gauzy is the [GNU Affero General Public License v3.0](https://www.gnu.org/licenses/agpl-3.0.en.html).
+## Paid plans
 
-### Key Terms
+The software is free. When you host Ever Gauzy yourself, its members and
+companies are unlimited, with or without a plan.
 
-- ✅ Free to use, modify, and distribute
-- ✅ Can be used for commercial purposes
-- ⚠️ Must disclose source code of modifications
-- ⚠️ Must use the same license for derivatives
-- ⚠️ Must provide source to users accessing over a network
+Ever Co. LTD sells services for it:
 
-### AGPL Compliance
+- **Self-Hosted, Business and Unlimited plans:** membership of Ever Platform,
+  access to Ever SI and customer support
+- **Self-Hosted, pay once:** lifetime membership of Ever Platform and access to
+  Ever SI for 25 members, with customer support paid separately
+- **Cloud:** we run Ever Gauzy for you
 
-If you modify Ever Gauzy and provide it as a network service:
-
-1. You must make your modified source code available
-2. Users must be able to access the source
-3. The AGPL license must be preserved
-
-## Commercial License
-
-For organizations that cannot comply with the AGPL:
-
-- No source disclosure requirement
-- Proprietary modifications allowed
-- SaaS usage without AGPL obligations
-- Priority support available
-
-Contact [info@ever.co](mailto:info@ever.co) for commercial licensing.
+See the [pricing page](https://gauzy.co/pricing).
 
 ## Related Pages
 
-- [Third-Party Licenses](/licensing/third-party-licenses) — dependencies
-- [Trademark Policy](/licensing/trademark-policy) — brand usage
+- [Third-Party Licenses](/licensing/third-party-licenses): dependencies
+- [Trademark Policy](/licensing/trademark-policy): brand usage
