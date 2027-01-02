@@ -18,7 +18,7 @@ Ever Gauzy is licensed under the **Apache License, Version 2.0** (Apache-2.0).
 | Modification       | Allowed, state which files you changed                   |
 | Commercial use     | Allowed, also in closed-source products                  |
 | Patent grant       | Included                                                 |
-| Attribution        | Keep the copyright and license notices and the NOTICE file |
+| Attribution        | Include a copy of the license, keep the notices and the NOTICE file |
 | Trademarks         | Not licensed                                             |
 
 ### What This Means
@@ -28,6 +28,8 @@ Ever Gauzy is licensed under the **Apache License, Version 2.0** (Apache-2.0).
 - ✅ You **can** host it for your organization
 - ✅ You **can** keep your changes private
 - ⚠️ You **must** include a copy of the license and keep the copyright and license notices and the NOTICE file
+
+Versions released before 1 January 2027 were published under the GNU Affero General Public License, version 3 (AGPL-3.0). They stay available under that license.
 
 ## Paid plans
 

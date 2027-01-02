@@ -13,8 +13,10 @@ Ever Gauzy is open source under the [Apache License, Version 2.0](https://github
 - ✅ Distribute it, also in closed-source and commercial products
 - ✅ Host it for your own organization or for your customers
 - ✅ Keep your changes private
-- ⚠️ Keep the copyright and license notices and the NOTICE file, and state which files you changed
+- ⚠️ Include a copy of the license, keep the copyright and license notices and the NOTICE file, and state which files you changed
 - ⚠️ Trademarks are not licensed (see the [Trademark Policy](/licensing/trademark-policy))
+
+Versions released before 1 January 2027 were published under the GNU Affero General Public License, version 3 (AGPL-3.0). They stay available under that license.
 
 ## Paid plans
 
