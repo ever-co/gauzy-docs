@@ -29,7 +29,7 @@ Key third-party dependencies and their licenses.
 | -------------------- | ------------------------ |
 | **Bootstrap**        | MIT                      |
 | **Angular Material** | MIT                      |
-| **CKEditor 5**       | GPL-2.0+ (or commercial) |
+| **Tiptap**           | MIT                      |
 | **FullCalendar**     | MIT                      |
 | **Chart.js**         | MIT                      |
 
@@ -46,7 +46,6 @@ Key third-party dependencies and their licenses.
 ## License Compliance
 
 - Most dependencies are MIT licensed (permissive)
-- CKEditor may require a commercial license for some use cases
 - Always verify latest license terms when upgrading
 
 ## Related Pages
