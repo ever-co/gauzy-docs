@@ -558,7 +558,6 @@ wscat -c wss://mcp.gauzy.co/sse \
 - Compression enabled (per-message deflate)
 - 16MB max payload size
 - Server-initiated notifications
-- Sub-second latency
 - Perfect for dashboards and live monitoring
 
 ---
@@ -1173,7 +1172,7 @@ See https://github.com/ever-co/gauzy/releases for release notes and changelogs.
 
 - Complete request/response logging
 - User action tracking
-- Failed authentication alerting
+- Failed authentication logging
 
 ### Compliance
 
