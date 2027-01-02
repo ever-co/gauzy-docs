@@ -23,7 +23,7 @@ Our remote MCP infrastructure is ready for immediate use:
 **What this means for you:**
 
 - No installation or hosting required
-- Enterprise-grade infrastructure with 99.9% uptime
+- Infrastructure hosted and run by Ever Co. LTD
 - OAuth 2.0 secured endpoints
 - Automatic scaling and load balancing
 - Real-time operations with WebSocket support
@@ -558,7 +558,6 @@ wscat -c wss://mcp.gauzy.co/sse \
 - Compression enabled (per-message deflate)
 - 16MB max payload size
 - Server-initiated notifications
-- Sub-second latency
 - Perfect for dashboards and live monitoring
 
 ---
@@ -1023,7 +1022,7 @@ curl -X POST https://mcpauth.gauzy.co/oauth2/introspect \
 
 - Default limit: 100 requests per 15 minutes
 - Wait for rate limit window to reset
-- For higher limits, contact support for enterprise plan
+- For higher limits, contact support
 - Check `X-RateLimit-Remaining` header in responses
 
 ### Tool Execution Errors
@@ -1110,14 +1109,9 @@ curl -X POST https://mcp.gauzy.co/sse \
 - **Session TTL**: 30 minutes (sliding window)
 - **Token expiry**: 15 minutes (access), 7 days (refresh)
 
-### Performance Metrics
+### Performance
 
-**Production Server Performance:**
-
-- **Latency**: < 100ms (p50), < 500ms (p99)
-- **Uptime**: 99.9% SLA
-- **Throughput**: 10,000+ requests/second
-- **Concurrent connections**: 50,000+ (WebSocket)
+Response times depend on the tool, on the amount of data and on the server that runs it. We promise no fixed figures.
 
 ---
 
@@ -1158,7 +1152,6 @@ See https://github.com/ever-co/gauzy/releases for release notes and changelogs.
 - TLS 1.3 encryption for all connections
 - Perfect Forward Secrecy (PFS)
 - HSTS headers enforced
-- Certificate pinning support
 
 **Authentication & Authorization:**
 
@@ -1171,7 +1164,6 @@ See https://github.com/ever-co/gauzy/releases for release notes and changelogs.
 **Data Protection:**
 
 - No storage of Gauzy passwords
-- Tokens encrypted at rest (Redis)
 - Session hijacking protection
 - CSRF protection for state-changing operations
 - XSS prevention with HTML escaping
@@ -1180,43 +1172,40 @@ See https://github.com/ever-co/gauzy/releases for release notes and changelogs.
 
 - Complete request/response logging
 - User action tracking
-- Failed authentication alerting
-- Anomaly detection
-- Compliance reporting
+- Failed authentication logging
 
 ### Compliance
 
 **Standards:**
 
-- SOC 2 Type II (in progress)
-- GDPR compliant
-- CCPA compliant
 - OAuth 2.0 (RFC 6749, 6750)
 - OpenID Connect compatible
 
-**Data Residency:**
+**Data protection:**
 
-- Production: US East (configurable)
-- Data never leaves your specified region
-- On-premise deployment available
+- [Data Processing Addendum](https://gauzy.co/dpa), the agreement about personal data
+- [Security](https://gauzy.co/security), what we do to protect the data. We do not hold a SOC 2 report.
+- [Sub-processors](https://gauzy.co/subprocessors), who processes data for us and where
+
+**Place of the data:** it depends on three things: where the Gauzy API runs that `API_BASE_URL` names, where the MCP server runs, and which AI client you connect, because the client receives the results. Nothing of it reaches our servers only when you host both the API and the MCP server yourself. Our hosted servers use the providers in the list above.
 
 ---
 
-## 🌟 Enterprise Features
+## 🌟 Paid Plans
 
-Contact us for enterprise features:
+- **Business subscription**: 8/5 customer support
+- **Unlimited subscription**: 24/7 customer support
 
-- **Higher Rate Limits**: Custom limits for high-volume usage
-- **SLA Guarantees**: 99.99% uptime with credits
-- **Priority Support**: 24/7 dedicated support team
+With the free software and with any one-time purchase, customer support is available at additional charge.
+
+We also help with:
+
 - **Custom Deployment**: On-premise or private cloud
-- **SSO Integration**: SAML 2.0, LDAP, Active Directory
-- **Advanced Analytics**: Usage metrics and insights
-- **Dedicated Infrastructure**: Isolated servers
 - **Custom Integrations**: Tailored tool development
-- **Training & Onboarding**: Team training sessions
 
-**Contact**: enterprise@ever.co
+**Plans and prices**: https://gauzy.co/pricing
+
+**Contact**: sales@ever.co
 
 ---
 

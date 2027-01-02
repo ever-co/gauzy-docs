@@ -7,7 +7,7 @@ sidebar_position: 99
 
 # Support
 
-Get help with Ever Gauzy — from community resources to enterprise support.
+Get help with Ever Gauzy — from community resources to the support of a paid plan.
 
 ## Community Support
 
@@ -39,9 +39,9 @@ yarn --version
 
 ## Support with a paid plan
 
-The Business edition includes 8/5 customer support, and the Unlimited edition
-24/7. With the Community edition and with one-time purchases, customer support
-is available at additional charge.
+The Business subscription includes 8/5 customer support, and the Unlimited
+subscription 24/7. With the free software and with any one-time purchase,
+customer support is available at additional charge.
 
 We also help with:
 

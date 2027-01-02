@@ -20,7 +20,7 @@ Key third-party dependencies and their licenses.
 | **RxJS**       | Apache-2.0         | Reactive programming |
 | **PostgreSQL** | PostgreSQL License | Database             |
 | **SQLite**     | Public Domain      | Database             |
-| **Redis**      | BSD-3-Clause       | Cache                |
+| **Redis**      | Depends on version | Cache                |
 | **Nebular**    | MIT                | UI components        |
 
 ## UI Libraries
@@ -29,7 +29,7 @@ Key third-party dependencies and their licenses.
 | -------------------- | ------------------------ |
 | **Bootstrap**        | MIT                      |
 | **Angular Material** | MIT                      |
-| **CKEditor 5**       | GPL-2.0+ (or commercial) |
+| **Tiptap**           | MIT                      |
 | **FullCalendar**     | MIT                      |
 | **Chart.js**         | MIT                      |
 
@@ -46,9 +46,10 @@ Key third-party dependencies and their licenses.
 ## License Compliance
 
 - Most dependencies are MIT licensed (permissive)
-- CKEditor may require a commercial license for some use cases
+- Redis up to 7.2 is under BSD-3-Clause, Redis 7.4 under RSALv2 or SSPLv1,
+  and Redis 8 under RSALv2, SSPLv1 or AGPL-3.0
 - Always verify latest license terms when upgrading
 
 ## Related Pages
 
-- [Licensing](/licensing/licensing) — Ever Gauzy license options
+- [Licensing](/licensing/licensing) — Ever Gauzy license

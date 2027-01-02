@@ -89,7 +89,7 @@ graph TD
 - **Freelancers & Contractors** — time tracking, invoicing, and client management
 - **Remote Teams** — activity monitoring, desktop timer, and team collaboration
 - **Startups** — project management, recruitment (ATS), and goal tracking
-- **Open Source Projects** — free hosting and licensing for qualifying non-profit/open-source projects
+- **Open Source Projects** — free membership of Ever Platform and a free hosting option for qualifying non-profit/open-source projects
 
 ### Industries
 

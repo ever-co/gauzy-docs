@@ -14,7 +14,7 @@ Shared and reusable UI components across the Gauzy frontend.
 | **Angular Material** | `@angular/material`           | Additional components |
 | **Smart Table**      | `angular2-smart-table`        | Data tables           |
 | **FullCalendar**     | `@fullcalendar/angular`       | Calendar views        |
-| **CKEditor**         | `@ckeditor/ckeditor5-angular` | Rich text editor      |
+| **Tiptap**           | `@tiptap/core`                | Rich text editor      |
 
 ## Custom Components
 
