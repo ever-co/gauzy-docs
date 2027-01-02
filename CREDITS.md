@@ -9,9 +9,9 @@ We acknowledge and are grateful to these developers for their contributions to o
   License (MIT) https://github.com/facebook/Docusaurus/blob/master/LICENSE
 
   These files of this repository come from Docusaurus and stay under the MIT License:
-  - website/src/pages/_index.tsx
-  - website/src/pages/_help.tsx
-  - website/src/theme/DocRoot/Layout/Main/styles.module.css
+  * website/src/pages/_index.tsx
+  * website/src/pages/_help.tsx
+  * website/src/theme/DocRoot/Layout/Main/styles.module.css
 
   MIT License
 

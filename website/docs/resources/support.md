@@ -39,7 +39,9 @@ yarn --version
 
 ## Support with a paid plan
 
-The Business edition includes 8/5 customer support, and the Unlimited edition 24/7. With the Community edition and with one-time purchases, customer support is available at additional charge.
+The Business edition includes 8/5 customer support, and the Unlimited edition
+24/7. With the Community edition and with one-time purchases, customer support
+is available at additional charge.
 
 We also help with:
 

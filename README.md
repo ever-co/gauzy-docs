@@ -52,7 +52,11 @@ Ever® Gauzy™ documentation is open source under the [Apache License, Version 
 
 You may use, change and distribute it, in open-source and in closed-source products, under the terms of that license.
 
-We support the open-source community. If you're building awesome non-profit/open-source projects, we're happy to help with a free hosting option (subject to [acceptance criteria](https://github.com/ever-co/gauzy/wiki/Free-license-and-hosting-for-Non-profit-and-Open-Source-projects)). Feel free to contact us at <mailto:ever@ever.co> to make a request.
+We support the open-source community. If you're building awesome
+non-profit/open-source projects, we're happy to help with a free hosting option
+(subject to [acceptance
+criteria](https://github.com/ever-co/gauzy/wiki/Free-license-and-hosting-for-Non-profit-and-Open-Source-projects)).
+Feel free to contact us at <mailto:ever@ever.co> to make a request.
 
 [![FOSSA Status](https://app.fossa.io/api/projects/git%2Bgithub.com%2Fever-co%2Fever-gauzy-docs.svg?type=large)](https://app.fossa.io/projects/git%2Bgithub.com%2Fever-co%2Fever-gauzy-docs?ref=badge_large)
 
@@ -65,7 +69,7 @@ The trademarks may only be used with the written permission of Ever Co. LTD. and
 
 All other brand and product names are trademarks, registered trademarks, or service marks of their respective holders.
 
-#### Copyright © 2019-present, Ever Co. LTD.
+### Copyright © 2019-present, Ever Co. LTD
 
 [![Known Vulnerabilities](https://snyk.io/test/github/ever-co/gauzy-docs/badge.svg?targetFile=website%2Fpackage.json)](https://snyk.io/test/github/ever-co/gauzy-docs?targetFile=website%2Fpackage.json)
 [![Codacy Badge](https://app.codacy.com/project/badge/Grade/16495a65fe7140f8aea7e5227ea13150)](https://app.codacy.com/gh/ever-co/ever-gauzy-docs/dashboard?utm_source=gh&utm_medium=referral&utm_content=&utm_campaign=Badge_grade)
